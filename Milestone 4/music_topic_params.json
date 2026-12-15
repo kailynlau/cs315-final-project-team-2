@@ -1,0 +1,9 @@
+{
+  "group": "music",
+  "embedder": "minilm",
+  "min_topic_size": 40,
+  "nr_topics": null,
+  "cluster_method": "eom",
+  "reduce_outliers": false,
+  "seed": 42
+}
