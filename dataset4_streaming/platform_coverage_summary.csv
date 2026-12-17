@@ -1,0 +1,7 @@
+group,platform,eligible_tracks,tracks_found,track_coverage_%,eligible_dramas,dramas_represented
+control,Circle,1024,19,1.85546875,47,6
+control,Spotify,1024,22,2.1484375,47,12
+control,YouTube,1024,986,96.2890625,47,44
+music,Circle,1228,21,1.710097719869707,47,3
+music,Spotify,1228,32,2.6058631921824102,47,10
+music,YouTube,1228,1127,91.77524429967427,47,40

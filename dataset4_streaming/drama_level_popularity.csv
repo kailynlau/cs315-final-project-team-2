@@ -1,0 +1,104 @@
+show,group,drama_median,platform,metric
+A Time Called You (2023),control,14.641056751999242,Circle,log_circle_peak_points
+Castaway Diva (2023),music,14.671777362568895,Circle,log_circle_peak_points
+Do You Like Brahms? (2020),music,15.173438353149827,Circle,log_circle_peak_points
+Hometown Cha-Cha-Cha (2021),control,15.202740481309315,Circle,log_circle_peak_points
+Jirisan (2021),control,15.108754708624248,Circle,log_circle_peak_points
+Lovely Runner (2024),music,15.283793448966996,Circle,log_circle_peak_points
+Lovers of the Red Sky (2021),control,14.812723733507676,Circle,log_circle_peak_points
+Mental Coach Jegal (2022),control,14.610744902607568,Circle,log_circle_peak_points
+Run On (2020),control,14.675140352236655,Circle,log_circle_peak_points
+A Time Called You (2023),control,15.802462480198896,Spotify,log_spotify_streams
+Castaway Diva (2023),music,14.745367430900423,Spotify,log_spotify_streams
+Do Do Sol Sol La La Sol (2020),music,14.904023351321419,Spotify,log_spotify_streams
+Do You Like Brahms? (2020),music,15.040687305177332,Spotify,log_spotify_streams
+Doona! (2023),music,13.984648487164268,Spotify,log_spotify_streams
+Hometown Cha-Cha-Cha (2021),control,17.457218789215815,Spotify,log_spotify_streams
+Jirisan (2021),control,13.554235660614196,Spotify,log_spotify_streams
+Live (2018),control,16.24002005485449,Spotify,log_spotify_streams
+Lovely Runner (2024),music,16.980642213819642,Spotify,log_spotify_streams
+Lovers of the Red Sky (2021),control,14.710005886281918,Spotify,log_spotify_streams
+Marry My Husband (2024),control,13.67635078424917,Spotify,log_spotify_streams
+Mimicus (2022),music,15.153103263497732,Spotify,log_spotify_streams
+My Lovely Liar (2023),music,14.056491669840184,Spotify,log_spotify_streams
+Romance in the House (2024),control,13.52291242144688,Spotify,log_spotify_streams
+Run On (2020),control,15.029199111175734,Spotify,log_spotify_streams
+Summer Strike (2022),control,15.705364509045905,Spotify,log_spotify_streams
+The Dream Life of Mr. Kim (2025),control,12.757890389116152,Spotify,log_spotify_streams
+The Good Bad Mother (2023),control,14.501195697264633,Spotify,log_spotify_streams
+The Liar and His Lover (2017),music,15.562736814334814,Spotify,log_spotify_streams
+The Nice Guy (2025),music,12.818173095725953,Spotify,log_spotify_streams
+Uncontrollably Fond (2016),music,16.641889186710358,Spotify,log_spotify_streams
+Unicorn (2022),control,13.32983760354794,Spotify,log_spotify_streams
+A Piece of Your Mind (2020),music,11.216606199122785,YouTube,log_youtube_views
+A Time Called You (2023),control,11.576228848639467,YouTube,log_youtube_views
+A Virtuous Business (2024),control,6.075346031088684,YouTube,log_youtube_views
+About Time (2018),music,9.120404053053562,YouTube,log_youtube_views
+Avengers Social Club (2017),control,7.797940205532427,YouTube,log_youtube_views
+Bad and Crazy (2021),control,8.200013648175434,YouTube,log_youtube_views
+Blessing of the Sea (2019),music,5.2398256888051264,YouTube,log_youtube_views
+Broke Rookie Star (2022),music,10.974985548712667,YouTube,log_youtube_views
+Castaway Diva (2023),music,8.862766742283796,YouTube,log_youtube_views
+Dear Hongrang (2025),control,10.581417961018962,YouTube,log_youtube_views
+Delightfully Deceitful (2023),control,5.810692586582864,YouTube,log_youtube_views
+Divorce Attorney Shin (2023),music,6.665036619848783,YouTube,log_youtube_views
+Do Do Sol Sol La La Sol (2020),music,6.93575731957595,YouTube,log_youtube_views
+Do You Like Brahms? (2020),music,13.960097363682907,YouTube,log_youtube_views
+Doona! (2023),music,13.403358401138965,YouTube,log_youtube_views
+EXO Next Door (2015),music,10.685080497526661,YouTube,log_youtube_views
+Entertainer (2016),music,12.32130576624832,YouTube,log_youtube_views
+Forest (2020),control,8.798001694924846,YouTube,log_youtube_views
+High Society (2015),control,13.287570989154379,YouTube,log_youtube_views
+Hometown Cha-Cha-Cha (2021),control,11.177087978135173,YouTube,log_youtube_views
+I Wanna Hear Your Song (2019),music,11.061641523912554,YouTube,log_youtube_views
+Imitation (2021),music,8.746212786384836,YouTube,log_youtube_views
+Jirisan (2021),control,6.1463292576688975,YouTube,log_youtube_views
+Let Free the Curse of Taekwondo (2024),control,11.278038225698847,YouTube,log_youtube_views
+Let Me Be Your Knight (2021),music,5.886104031450156,YouTube,log_youtube_views
+Let Me Introduce Her (2018),control,7.508501544476864,YouTube,log_youtube_views
+Love (ft. Marriage and Divorce) (2021),control,8.255048902752295,YouTube,log_youtube_views
+Lovely Runner (2024),music,11.427966977010596,YouTube,log_youtube_views
+Lovers of the Red Sky (2021),control,5.749392985908253,YouTube,log_youtube_views
+Man to Man (2017),control,7.531552381407289,YouTube,log_youtube_views
+Marry My Husband (2024),control,9.74899514766085,YouTube,log_youtube_views
+Mask (2017),music,11.331700812712366,YouTube,log_youtube_views
+Memorist (2020),control,7.986839124363453,YouTube,log_youtube_views
+Mental Coach Jegal (2022),control,6.192362489474872,YouTube,log_youtube_views
+Mimicus (2022),music,13.331014121813787,YouTube,log_youtube_views
+My Beautiful Bride (2015),control,8.887376485379763,YouTube,log_youtube_views
+My Lovely Liar (2023),music,8.897272113133987,YouTube,log_youtube_views
+My Military Valentine (2024),music,8.816570231471122,YouTube,log_youtube_views
+My Troublesome Star (2025),control,4.795756393757651,YouTube,log_youtube_views
+My Wonderful Life (2020),control,3.3546521701291496,YouTube,log_youtube_views
+Newtopia (2025),control,7.7014180929481455,YouTube,log_youtube_views
+Orange Marmalade (2015),music,7.039660349862076,YouTube,log_youtube_views
+"Persevere, Goo Hae Ra (2015)",music,13.463145450099017,YouTube,log_youtube_views
+Priest (2018),control,12.366723581413734,YouTube,log_youtube_views
+Pyramid Game (2024),control,10.472317375261074,YouTube,log_youtube_views
+Revolutionary Sisters (2021),music,10.63805725461523,YouTube,log_youtube_views
+Romance in the House (2024),control,6.380122536899765,YouTube,log_youtube_views
+Run On (2020),control,11.437867811242448,YouTube,log_youtube_views
+Secret Playlist (2023),music,9.875440068962657,YouTube,log_youtube_views
+Single Wife (2017),control,6.660575149839686,YouTube,log_youtube_views
+Sound Candy (2023),music,11.794579404683667,YouTube,log_youtube_views
+Spring of Youth (2025),music,10.285274533289716,YouTube,log_youtube_views
+Summer Strike (2022),control,12.86383108004437,YouTube,log_youtube_views
+Taxi Driver (2021),control,10.38698959720152,YouTube,log_youtube_views
+The Dream Life of Mr. Kim (2025),control,13.840058769885468,YouTube,log_youtube_views
+The Good Bad Mother (2023),control,8.456168489578463,YouTube,log_youtube_views
+The Great Shaman Ga Doo Shim (2021),control,11.899241065484034,YouTube,log_youtube_views
+The Heavenly Idol (2023),music,7.185074705023352,YouTube,log_youtube_views
+The Liar and His Lover (2017),music,13.82608827262295,YouTube,log_youtube_views
+The Miracle (2016),music,14.084326267564377,YouTube,log_youtube_views
+The Nice Guy (2025),music,5.298317366548036,YouTube,log_youtube_views
+The Villain of Romance (2023),control,9.311265190276933,YouTube,log_youtube_views
+The Whirlwind (2024),control,7.346010209913293,YouTube,log_youtube_views
+The Worst of Evil (2023),control,9.977063240194447,YouTube,log_youtube_views
+Twinkling Watermelon (2023),music,9.849136957786047,YouTube,log_youtube_views
+Uncle (2021),music,10.645074147284593,YouTube,log_youtube_views
+Uncontrollably Fond (2016),music,10.086732930705509,YouTube,log_youtube_views
+Unicorn (2022),control,9.713116625883956,YouTube,log_youtube_views
+Was It Love? (2020),control,7.541180909391311,YouTube,log_youtube_views
+When the Devil Calls Your Name (2019),music,6.705639094860003,YouTube,log_youtube_views
+Who Is She! (2024),music,7.623410652417012,YouTube,log_youtube_views
+Yellow (2017),music,13.384308854599535,YouTube,log_youtube_views
