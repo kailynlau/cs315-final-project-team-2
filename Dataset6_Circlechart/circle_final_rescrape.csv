@@ -1,0 +1,1366 @@
+chart_year,chart_week,week_start,rank,title_kr,artist_kr,points,track_title_en,track_artist,canonical_show,group,track_key
+2023,36,2023-09-03,197,아름다운 구속,NewJeans,1920444,Beautiful Restriction,NewJeans,A Time Called You,control,a-time-called-you__beautifulrestriction
+2023,37,2023-09-10,151,아름다운 구속,NewJeans,2276710,Beautiful Restriction,NewJeans,A Time Called You,control,a-time-called-you__beautifulrestriction
+2023,38,2023-09-17,162,아름다운 구속,NewJeans,2162693,Beautiful Restriction,NewJeans,A Time Called You,control,a-time-called-you__beautifulrestriction
+2024,21,2024-05-19,88,사랑과 우정사이,멜로망스(Melomance),3784202,Between Love and Friendship,Hong Dae Kwang,A Time Called You,control,a-time-called-you__betweenloveandfriendship
+2024,22,2024-05-26,169,사랑과 우정사이,멜로망스(Melomance),1903681,Between Love and Friendship,Hong Dae Kwang,A Time Called You,control,a-time-called-you__betweenloveandfriendship
+2023,37,2023-09-10,149,Never Ending Story,김민석,2289563,Never Ending Story,Kim Min Suk of MeloMance,A Time Called You,control,a-time-called-you__neverendingstory
+2023,38,2023-09-17,153,Never Ending Story,김민석,2283055,Never Ending Story,Kim Min Suk of MeloMance,A Time Called You,control,a-time-called-you__neverendingstory
+2021,40,2021-09-26,91,빛이 되어줘,김재환,4745391,Be the Light,Kim Jae Hwan (김재환),Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__bethelight
+2021,41,2021-10-03,135,빛이 되어줘,김재환,2894579,Be the Light,Kim Jae Hwan (김재환),Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__bethelight
+2021,42,2021-10-10,155,빛이 되어줘,김재환,2350891,Be the Light,Kim Jae Hwan (김재환),Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__bethelight
+2021,43,2021-10-17,112,행복했으면 좋겠어,이상이,3458917,I Hope You're Happy,Lee Sang Yi,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__ihopeyourehappy
+2021,39,2021-09-19,154,My Romance,CHEEZE (치즈),2453445,My Romance,CHEEZE,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__myromance
+2021,40,2021-09-26,196,My Romance,CHEEZE (치즈),2082920,My Romance,CHEEZE,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__myromance
+2021,41,2021-10-03,176,My Romance,CHEEZE (치즈),2167547,My Romance,CHEEZE,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__myromance
+2021,42,2021-10-10,194,My Romance,CHEEZE (치즈),1914214,My Romance,CHEEZE,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__myromance
+2021,38,2021-09-12,107,어느 햇살 좋은 날,케이시 (Kassy),4032106,One Sunny Day,Kassy,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__onesunnyday
+2021,39,2021-09-19,182,어느 햇살 좋은 날,케이시 (Kassy),2068543,One Sunny Day,Kassy,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__onesunnyday
+2021,40,2021-09-26,177,어느 햇살 좋은 날,케이시 (Kassy),2241556,One Sunny Day,Kassy,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__onesunnyday
+2021,41,2021-10-03,162,어느 햇살 좋은 날,케이시 (Kassy),2327597,One Sunny Day,Kassy,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__onesunnyday
+2021,42,2021-10-10,162,어느 햇살 좋은 날,케이시 (Kassy),2266176,One Sunny Day,Kassy,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__onesunnyday
+2021,41,2021-10-03,45,내 기억 속에 남아 있는 그대 모습은,산들,7598397,Remains in My Memory,San Deul,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__remainsinmymemory
+2021,42,2021-10-10,75,내 기억 속에 남아 있는 그대 모습은,산들,5584037,Remains in My Memory,San Deul,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__remainsinmymemory
+2021,43,2021-10-17,98,내 기억 속에 남아 있는 그대 모습은,산들,4333998,Remains in My Memory,San Deul,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__remainsinmymemory
+2021,44,2021-10-24,138,내 기억 속에 남아 있는 그대 모습은,산들,2849246,Remains in My Memory,San Deul,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__remainsinmymemory
+2021,45,2021-10-31,174,내 기억 속에 남아 있는 그대 모습은,산들,2329630,Remains in My Memory,San Deul,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__remainsinmymemory
+2021,37,2021-09-05,97,로맨틱 선데이,카더가든,3955462,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,38,2021-09-12,142,로맨틱 선데이,카더가든,2779343,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,39,2021-09-19,156,로맨틱 선데이,카더가든,2392929,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,40,2021-09-26,135,로맨틱 선데이,카더가든,2874986,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,41,2021-10-03,129,로맨틱 선데이,카더가든,2944522,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,42,2021-10-10,134,로맨틱 선데이,카더가든,2710028,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,43,2021-10-17,170,로맨틱 선데이,카더가든,2168661,Romantic Sunday,"Car, the garden",Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__romanticsunday
+2021,40,2021-09-26,113,바람,최유리,3321897,Wish,Choi Yu Ree,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__wish
+2021,41,2021-10-03,112,바람,최유리,3452367,Wish,Choi Yu Ree,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__wish
+2021,42,2021-10-10,97,바람,최유리,3974708,Wish,Choi Yu Ree,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__wish
+2021,43,2021-10-17,104,바람,최유리,4003744,Wish,Choi Yu Ree,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__wish
+2021,44,2021-10-24,142,바람,최유리,2799717,Wish,Choi Yu Ree,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__wish
+2021,45,2021-10-31,179,바람,최유리,2264194,Wish,Choi Yu Ree,Hometown Cha-Cha-Cha,control,hometown-cha-cha-cha__wish
+2021,50,2021-12-05,166,늘 곁에서 지금처럼,폴킴,2447623,Always With You,Paul Kim,Jirisan,control,jirisan__alwayswithyou
+2021,49,2021-11-28,113,나의 작은 정원,태연 (TAEYEON),3644591,Little Garden,Kim Tae Yeon,Jirisan,control,jirisan__littlegarden
+2021,44,2021-10-24,110,Memories,Maroon 5,3694143,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,45,2021-10-31,115,Memories,Maroon 5,3547767,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,46,2021-11-07,115,Memories,Maroon 5,3255674,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,47,2021-11-14,119,Memories,Maroon 5,3114204,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,49,2021-11-28,139,Memories,Maroon 5,2816790,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,50,2021-12-05,145,Memories,Maroon 5,2735077,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,51,2021-12-12,150,Memories,Maroon 5,2525326,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,52,2021-12-19,168,Memories,Maroon 5,2374088,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,1,2021-12-26,143,Memories,Maroon 5,2399767,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,2,2022-01-02,133,Memories,Maroon 5,2455850,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,3,2022-01-09,129,Memories,Maroon 5,2496779,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,4,2022-01-16,136,Memories,Maroon 5,2465292,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,5,2022-01-23,138,Memories,Maroon 5,2489085,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,6,2022-01-30,132,Memories,Maroon 5,2167842,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,7,2022-02-06,135,Memories,Maroon 5,2388684,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,8,2022-02-13,142,Memories,Maroon 5,2366283,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,9,2022-02-20,138,Memories,Maroon 5,2400031,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,10,2022-02-27,138,Memories,Maroon 5,2334090,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,11,2022-03-06,137,Memories,Maroon 5,2344138,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,12,2022-03-13,146,Memories,Maroon 5,2295904,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,13,2022-03-20,144,Memories,Maroon 5,2322396,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,14,2022-03-27,153,Memories,Maroon 5,2386809,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,15,2022-04-03,150,Memories,Maroon 5,2487541,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,16,2022-04-10,148,Memories,Maroon 5,2503329,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,17,2022-04-17,144,Memories,Maroon 5,2555610,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,18,2022-04-24,149,Memories,Maroon 5,2449957,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,19,2022-05-01,162,Memories,Maroon 5,2418871,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,20,2022-05-08,147,Memories,Maroon 5,2378694,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,21,2022-05-15,149,Memories,Maroon 5,2361314,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,22,2022-05-22,153,Memories,Maroon 5,2330197,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,23,2022-05-29,154,Memories,Maroon 5,2342277,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,24,2022-06-05,157,Memories,Maroon 5,2355198,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,25,2022-06-12,155,Memories,Maroon 5,2314301,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,26,2022-06-19,157,Memories,Maroon 5,2317040,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,27,2022-06-26,165,Memories,Maroon 5,2197484,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,28,2022-07-03,178,Memories,Maroon 5,2174699,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,29,2022-07-10,175,Memories,Maroon 5,1997278,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,30,2022-07-17,173,Memories,Maroon 5,1986809,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,31,2022-07-24,180,Memories,Maroon 5,1966327,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,32,2022-07-31,188,Memories,Maroon 5,1911434,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,33,2022-08-07,182,Memories,Maroon 5,1930203,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,34,2022-08-14,180,Memories,Maroon 5,1922365,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,35,2022-08-21,184,Memories,Maroon 5,1957427,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,36,2022-08-28,190,Memories,Maroon 5,1960897,Memories,Gaho,Jirisan,control,jirisan__memories
+2022,37,2022-09-04,196,Memories,Maroon 5,1937792,Memories,Gaho,Jirisan,control,jirisan__memories
+2021,47,2021-11-14,7,Stay,"The Kid LAROI, Justin Bieber",16783520,Stay,O3ohn,Jirisan,control,jirisan__stay
+2021,50,2021-12-05,13,Stay,"The Kid LAROI, Justin Bieber",13647303,Stay,O3ohn,Jirisan,control,jirisan__stay
+2021,51,2021-12-12,19,Stay,"The Kid LAROI, Justin Bieber",12529632,Stay,O3ohn,Jirisan,control,jirisan__stay
+2021,52,2021-12-19,20,Stay,"The Kid LAROI, Justin Bieber",11828135,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,1,2021-12-26,16,Stay,"The Kid LAROI, Justin Bieber",11982986,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,2,2022-01-02,17,Stay,"The Kid LAROI, Justin Bieber",12216958,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,3,2022-01-09,16,Stay,"The Kid LAROI, Justin Bieber",12053424,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,4,2022-01-16,17,Stay,"The Kid LAROI, Justin Bieber",11785449,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,5,2022-01-23,14,Stay,"The Kid LAROI, Justin Bieber",11662559,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,6,2022-01-30,15,Stay,"The Kid LAROI, Justin Bieber",10268641,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,7,2022-02-06,15,Stay,"The Kid LAROI, Justin Bieber",10992723,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,8,2022-02-13,16,Stay,"The Kid LAROI, Justin Bieber",10783586,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,9,2022-02-20,16,Stay,"The Kid LAROI, Justin Bieber",10782131,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,10,2022-02-27,17,Stay,"The Kid LAROI, Justin Bieber",10538031,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,11,2022-03-06,17,Stay,"The Kid LAROI, Justin Bieber",10463210,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,12,2022-03-13,18,Stay,"The Kid LAROI, Justin Bieber",10108706,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,13,2022-03-20,21,Stay,"The Kid LAROI, Justin Bieber",10149672,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,14,2022-03-27,19,Stay,"The Kid LAROI, Justin Bieber",10564981,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,15,2022-04-03,20,Stay,"The Kid LAROI, Justin Bieber",11363508,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,16,2022-04-10,17,Stay,"The Kid LAROI, Justin Bieber",11716223,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,17,2022-04-17,18,Stay,"The Kid LAROI, Justin Bieber",11611881,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,18,2022-04-24,19,Stay,"The Kid LAROI, Justin Bieber",11377895,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,19,2022-05-01,31,Stay,"The Kid LAROI, Justin Bieber",11465799,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,20,2022-05-08,21,Stay,"The Kid LAROI, Justin Bieber",11030281,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,21,2022-05-15,24,Stay,"The Kid LAROI, Justin Bieber",10829033,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,22,2022-05-22,25,Stay,"The Kid LAROI, Justin Bieber",10502480,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,23,2022-05-29,25,Stay,"The Kid LAROI, Justin Bieber",10269978,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,24,2022-06-05,26,Stay,"The Kid LAROI, Justin Bieber",9744153,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,25,2022-06-12,23,Stay,"The Kid LAROI, Justin Bieber",9557739,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,26,2022-06-19,25,Stay,"The Kid LAROI, Justin Bieber",9531723,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,27,2022-06-26,26,Stay,"The Kid LAROI, Justin Bieber",9093182,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,28,2022-07-03,28,Stay,"The Kid LAROI, Justin Bieber",9182519,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,29,2022-07-10,31,Stay,"The Kid LAROI, Justin Bieber",8948866,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,30,2022-07-17,35,Stay,"The Kid LAROI, Justin Bieber",8832623,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,31,2022-07-24,34,Stay,"The Kid LAROI, Justin Bieber",8869926,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,32,2022-07-31,33,Stay,"The Kid LAROI, Justin Bieber",8526438,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,33,2022-08-07,35,Stay,"The Kid LAROI, Justin Bieber",8331038,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,34,2022-08-14,34,Stay,"The Kid LAROI, Justin Bieber",8322150,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,35,2022-08-21,36,Stay,"The Kid LAROI, Justin Bieber",8499193,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,36,2022-08-28,36,Stay,"The Kid LAROI, Justin Bieber",8426702,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,37,2022-09-04,37,Stay,"The Kid LAROI, Justin Bieber",8130536,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,38,2022-09-11,41,Stay,"The Kid LAROI, Justin Bieber",8080641,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,39,2022-09-18,43,Stay,"The Kid LAROI, Justin Bieber",8001605,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,40,2022-09-25,45,Stay,"The Kid LAROI, Justin Bieber",8099769,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,41,2022-10-02,44,Stay,"The Kid LAROI, Justin Bieber",7753509,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,42,2022-10-09,44,Stay,"The Kid LAROI, Justin Bieber",7413270,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,43,2022-10-16,44,Stay,"The Kid LAROI, Justin Bieber",7378201,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,44,2022-10-23,43,Stay,"The Kid LAROI, Justin Bieber",7262683,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,45,2022-10-30,42,Stay,"The Kid LAROI, Justin Bieber",7087831,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,46,2022-11-06,43,Stay,"The Kid LAROI, Justin Bieber",7062198,Stay,O3ohn,Jirisan,control,jirisan__stay
+2022,47,2022-11-13,45,Stay,"The Kid LAROI, Justin Bieber",6944231,Stay,O3ohn,Jirisan,control,jirisan__stay
+2021,46,2021-11-07,30,Yours,진 (JIN),8553211,Yours,Jin of BTS,Jirisan,control,jirisan__yours
+2021,47,2021-11-14,145,Yours,진 (JIN),2534880,Yours,Jin of BTS,Jirisan,control,jirisan__yours
+2022,38,2022-09-11,173,Tally,BLACKPINK,2144588,ALLY,"J.Season (제이시즌), Lee Yong Yoon (이용윤), Goo Ja Wan (구자완)",Lovers of the Red Sky,control,lovers-of-the-red-sky__ally
+2022,39,2022-09-18,141,Tally,BLACKPINK,2891985,ALLY,"J.Season (제이시즌), Lee Yong Yoon (이용윤), Goo Ja Wan (구자완)",Lovers of the Red Sky,control,lovers-of-the-red-sky__ally
+2021,42,2021-10-10,116,긴 잠,이수,3106609,A Long Sleep,Isu (이수) of M.C. the Max,Lovers of the Red Sky,control,lovers-of-the-red-sky__alongsleep
+2021,43,2021-10-17,193,긴 잠,이수,1957527,A Long Sleep,Isu (이수) of M.C. the Max,Lovers of the Red Sky,control,lovers-of-the-red-sky__alongsleep
+2021,37,2021-09-05,153,나는 그대고 그대는 나였다,솔라,2444052,"Always, Be With You",Solar of Mamamoo,Lovers of the Red Sky,control,lovers-of-the-red-sky__alwaysbewithyou
+2021,42,2021-10-10,158,거짓말처럼,펀치 (Punch),2304885,As It Was A Lie,Punch,Lovers of the Red Sky,control,lovers-of-the-red-sky__asitwasalie
+2021,36,2021-08-29,92,나인가요,백현 (BAEKHYUN),5049257,Is It Me?,Byun Baek Hyun,Lovers of the Red Sky,control,lovers-of-the-red-sky__isitme
+2021,37,2021-09-05,127,나인가요,백현 (BAEKHYUN),3033146,Is It Me?,Byun Baek Hyun,Lovers of the Red Sky,control,lovers-of-the-red-sky__isitme
+2021,38,2021-09-12,173,나인가요,백현 (BAEKHYUN),2333935,Is It Me?,Byun Baek Hyun,Lovers of the Red Sky,control,lovers-of-the-red-sky__isitme
+2022,6,2022-01-30,200,My Love,김종국,1475236,MY LOVE,"J.Season (제이시즌), Kim Hyun Joon (김현준)",Lovers of the Red Sky,control,lovers-of-the-red-sky__mylove
+2022,25,2022-06-12,70,MY LOVE (Feat. RAVI),서인국,5789552,MY LOVE,"J.Season (제이시즌), Kim Hyun Joon (김현준)",Lovers of the Red Sky,control,lovers-of-the-red-sky__mylove
+2021,40,2021-09-26,142,너의 눈물이 나의 눈을 적실 때,에일리 (Ailee),2710717,When Your Tears Wet My Eyes,Ailee,Lovers of the Red Sky,control,lovers-of-the-red-sky__whenyourtearswetmyeyes
+2022,40,2022-09-25,192,I Remember You,이승윤,2214960,I Remember You,Lee Seung Yoon (이승윤),Mental Coach Jegal,control,mental-coach-jegal__irememberyou
+2021,3,2021-01-10,141,그대는 어디에,김나영,2362286,Where Are You,Kim Na Young,Run On,control,run-on__whereareyou
+2021,4,2021-01-17,151,그대는 어디에,김나영,2296996,Where Are You,Kim Na Young,Run On,control,run-on__whereareyou
+2023,45,2023-11-05,144,그날 밤,정승환,2227600,Night and Day,Jung Seung Hwan,Castaway Diva,music,castaway-diva__nightandday
+2024,18,2024-04-28,183,RESET,IVE (아이브),1891364,Rest,Lee Moo Jin (이무진),Castaway Diva,music,castaway-diva__rest
+2023,44,2023-10-29,189,Someday,박은빈,1957243,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,45,2023-11-05,115,Someday,박은빈,2853064,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,46,2023-11-12,108,Someday,박은빈,2655138,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,47,2023-11-19,115,Someday,박은빈,2530331,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,48,2023-11-26,125,Someday,박은빈,2420855,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,49,2023-12-03,126,Someday,박은빈,2281095,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,50,2023-12-10,197,Someday,박은빈,1649528,Someday,Park Eun Bin,Castaway Diva,music,castaway-diva__someday
+2023,47,2023-11-19,130,항해,윈터 (WINTER),2354355,Voyage,Winter of aespa,Castaway Diva,music,castaway-diva__voyage
+2020,40,2020-09-27,110,아름다운 한 사람,케이윌 (K.Will),3731480,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2020,41,2020-10-04,199,아름다운 한 사람,케이윌 (K.Will),2213735,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2021,11,2021-03-07,124,Beautiful (Feat. Skinny Brown),ASH ISLAND,3122736,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2021,12,2021-03-14,156,Beautiful (Feat. Skinny Brown),ASH ISLAND,2344766,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2021,13,2021-03-21,194,Beautiful (Feat. Skinny Brown),ASH ISLAND,2039130,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2021,29,2021-07-11,153,Beautiful,Anne-Marie,2467479,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2021,30,2021-07-18,148,Beautiful,Anne-Marie,2513938,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2021,32,2021-08-01,191,Beautiful,Anne-Marie,1872182,Beautiful,K.Will,Do You Like Brahms?,music,do-you-like-brahms__beautiful
+2020,39,2020-09-20,110,그리워하면 그댈 만날까봐,김나영,4051352,Dream,Kim Na Young,Do You Like Brahms?,music,do-you-like-brahms__dream
+2020,40,2020-09-27,167,그리워하면 그댈 만날까봐,김나영,2445955,Dream,Kim Na Young,Do You Like Brahms?,music,do-you-like-brahms__dream
+2020,41,2020-10-04,73,happy,백현 (BAEKHYUN),6427737,Happy,Byun Baek Hyun,Do You Like Brahms?,music,do-you-like-brahms__happy
+2020,42,2020-10-11,200,happy,백현 (BAEKHYUN),2342329,Happy,Byun Baek Hyun,Do You Like Brahms?,music,do-you-like-brahms__happy
+2020,38,2020-09-13,59,내일은 고백할게,태연 (TAEYEON),7900329,Kiss Me,Kim Tae Yeon,Do You Like Brahms?,music,do-you-like-brahms__kissme
+2020,39,2020-09-20,77,내일은 고백할게,태연 (TAEYEON),6041783,Kiss Me,Kim Tae Yeon,Do You Like Brahms?,music,do-you-like-brahms__kissme
+2020,40,2020-09-27,122,내일은 고백할게,태연 (TAEYEON),3505556,Kiss Me,Kim Tae Yeon,Do You Like Brahms?,music,do-you-like-brahms__kissme
+2020,41,2020-10-04,146,내일은 고백할게,태연 (TAEYEON),2985424,Kiss Me,Kim Tae Yeon,Do You Like Brahms?,music,do-you-like-brahms__kissme
+2020,42,2020-10-11,177,내일은 고백할게,태연 (TAEYEON),2505057,Kiss Me,Kim Tae Yeon,Do You Like Brahms?,music,do-you-like-brahms__kissme
+2020,38,2020-09-13,119,널 사랑했던 한 사람,펀치 (Punch),3520578,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2020,39,2020-09-20,141,널 사랑했던 한 사람,펀치 (Punch),3009703,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2020,40,2020-09-27,171,널 사랑했던 한 사람,펀치 (Punch),2409163,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2020,50,2020-12-06,102,Lovegame,백예린,4747481,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2020,51,2020-12-13,102,Lovegame,백예린,4708324,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2020,52,2020-12-20,155,Lovegame,백예린,2608920,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2021,1,2020-12-27,193,Lovegame,백예린,1910607,Love Me,Punch,Do You Like Brahms?,music,do-you-like-brahms__loveme
+2020,40,2020-09-27,154,노래해요 그대 듣도록,거미,2597512,Love Song,Gummy,Do You Like Brahms?,music,do-you-like-brahms__lovesong
+2020,40,2020-09-27,29,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",10749898,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,41,2020-10-04,52,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",8351011,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,42,2020-10-11,57,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",8067311,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,43,2020-10-18,71,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",7371730,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,44,2020-10-25,78,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",6773954,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,45,2020-11-01,82,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",6515680,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,46,2020-11-08,90,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",6171751,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,47,2020-11-15,103,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",5727913,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,48,2020-11-22,120,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",3779317,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,49,2020-11-29,127,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",3340289,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,50,2020-12-06,151,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",2931145,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,51,2020-12-13,177,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",2428411,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,52,2020-12-20,200,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",2123146,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2021,1,2020-12-27,180,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",2003620,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2021,2,2021-01-03,181,밤하늘의 저 별처럼,"헤이즈 (Heize), 펀치 (Punch)",1882076,Midnight,Heize & Punch,Do You Like Brahms?,music,do-you-like-brahms__midnight
+2020,45,2020-11-01,103,My Love,다비치,5436016,My Love,Jo Yoo Ri (조유리) of IZONE,Do You Like Brahms?,music,do-you-like-brahms__mylove
+2020,46,2020-11-08,167,My Love,다비치,2599346,My Love,Jo Yoo Ri (조유리) of IZONE,Do You Like Brahms?,music,do-you-like-brahms__mylove
+2020,37,2020-09-06,152,너의 달빛,첸 (CHEN),2512769,Your Moonlight,Chen,Do You Like Brahms?,music,do-you-like-brahms__yourmoonlight
+2024,19,2024-05-05,181,A Day,종호 (ATEEZ),1832365,A Day,Choi Jong Ho of ATEEZ,Lovely Runner,music,lovely-runner__aday
+2024,20,2024-05-12,152,A Day,종호 (ATEEZ),2037329,A Day,Choi Jong Ho of ATEEZ,Lovely Runner,music,lovely-runner__aday
+2024,21,2024-05-19,137,A Day,종호 (ATEEZ),2230576,A Day,Choi Jong Ho of ATEEZ,Lovely Runner,music,lovely-runner__aday
+2024,22,2024-05-26,133,A Day,종호 (ATEEZ),2373354,A Day,Choi Jong Ho of ATEEZ,Lovely Runner,music,lovely-runner__aday
+2024,23,2024-06-02,145,A Day,종호 (ATEEZ),2005951,A Day,Choi Jong Ho of ATEEZ,Lovely Runner,music,lovely-runner__aday
+2024,24,2024-06-09,187,A Day,종호 (ATEEZ),1689757,A Day,Choi Jong Ho of ATEEZ,Lovely Runner,music,lovely-runner__aday
+2024,24,2024-06-09,154,선물,멜로망스(Melomance),1931966,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,25,2024-06-16,154,선물,멜로망스(Melomance),1945115,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,26,2024-06-23,160,선물,멜로망스(Melomance),1892454,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,27,2024-06-30,163,선물,멜로망스(Melomance),1830313,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,28,2024-07-07,164,선물,멜로망스(Melomance),1786296,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,29,2024-07-14,177,선물,멜로망스(Melomance),1760287,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,30,2024-07-21,168,선물,멜로망스(Melomance),1726159,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,31,2024-07-28,171,선물,멜로망스(Melomance),1644304,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,32,2024-08-04,177,선물,멜로망스(Melomance),1584925,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,33,2024-08-11,175,선물,멜로망스(Melomance),1594523,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,34,2024-08-18,176,선물,멜로망스(Melomance),1638533,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,35,2024-08-25,180,선물,멜로망스(Melomance),1674022,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,36,2024-09-01,189,선물,멜로망스(Melomance),1718957,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,37,2024-09-08,187,선물,멜로망스(Melomance),1739522,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,38,2024-09-15,188,선물,멜로망스(Melomance),1574999,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,39,2024-09-22,180,선물,멜로망스(Melomance),1810751,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,40,2024-09-29,169,선물,멜로망스(Melomance),1793396,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,41,2024-10-06,161,선물,멜로망스(Melomance),1839831,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,42,2024-10-13,158,선물,멜로망스(Melomance),1943524,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,43,2024-10-20,153,선물,멜로망스(Melomance),1995126,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,44,2024-10-27,150,선물,멜로망스(Melomance),2051287,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,45,2024-11-03,138,선물,멜로망스(Melomance),2085513,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,46,2024-11-10,140,선물,멜로망스(Melomance),2070510,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,47,2024-11-17,158,선물,멜로망스(Melomance),1980649,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,48,2024-11-24,172,선물,멜로망스(Melomance),1814902,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,49,2024-12-01,176,선물,멜로망스(Melomance),1745516,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,50,2024-12-08,183,선물,멜로망스(Melomance),1705212,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,51,2024-12-15,191,선물,멜로망스(Melomance),1654678,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,52,2024-12-22,191,선물,멜로망스(Melomance),1595305,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,1,2024-12-29,177,선물,멜로망스(Melomance),1617730,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,2,2025-01-05,173,선물,멜로망스(Melomance),1684599,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,3,2025-01-12,179,선물,멜로망스(Melomance),1686245,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,4,2025-01-19,178,선물,멜로망스(Melomance),1716938,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,5,2025-01-26,180,선물,멜로망스(Melomance),1468722,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,6,2025-02-02,170,선물,멜로망스(Melomance),1696029,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,7,2025-02-09,168,선물,멜로망스(Melomance),1745878,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,8,2025-02-16,158,선물,멜로망스(Melomance),1802381,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,9,2025-02-23,162,선물,멜로망스(Melomance),1796471,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,10,2025-03-02,165,선물,멜로망스(Melomance),1762256,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,11,2025-03-09,176,선물,멜로망스(Melomance),1787830,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,12,2025-03-16,171,선물,멜로망스(Melomance),1816119,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,13,2025-03-23,165,선물,멜로망스(Melomance),1871989,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,14,2025-03-30,165,선물,멜로망스(Melomance),1882100,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,15,2025-04-06,154,선물,멜로망스(Melomance),2022544,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,16,2025-04-13,159,선물,멜로망스(Melomance),1982594,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,17,2025-04-20,156,선물,멜로망스(Melomance),2001842,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,18,2025-04-27,155,선물,멜로망스(Melomance),1920752,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,19,2025-05-04,148,선물,멜로망스(Melomance),1859963,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,20,2025-05-11,159,선물,멜로망스(Melomance),1858232,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2025,21,2025-05-18,173,선물,멜로망스(Melomance),1822767,Gift,Ha Sung Woon,Lovely Runner,music,lovely-runner__gift
+2024,19,2024-05-05,128,I`ll Be There,이클립스,2373121,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,20,2024-05-12,122,I`ll Be There,이클립스,2657577,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,21,2024-05-19,117,I`ll Be There,이클립스,2728983,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,22,2024-05-26,111,I`ll Be There,이클립스,2791035,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,23,2024-06-02,118,I`ll Be There,이클립스,2439637,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,24,2024-06-09,141,I`ll Be There,이클립스,2060927,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,25,2024-06-16,187,I`ll Be There,이클립스,1729433,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,43,2024-10-20,63,I`ll Be There,진 (JIN),4488664,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,44,2024-10-27,82,I`ll Be There,진 (JIN),3623131,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,45,2024-11-03,174,I`ll Be There,진 (JIN),1771375,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,46,2024-11-10,163,I`ll Be There,진 (JIN),1923501,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,47,2024-11-17,184,I`ll Be There,진 (JIN),1739116,I'll Be There,Eclipse,Lovely Runner,music,lovely-runner__illbethere
+2024,25,2024-06-16,42,그랬나봐,유회승 (N.Flying),5936016,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,26,2024-06-23,47,그랬나봐,유회승 (N.Flying),5604983,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,27,2024-06-30,50,그랬나봐,유회승 (N.Flying),5306427,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,28,2024-07-07,53,그랬나봐,유회승 (N.Flying),5115451,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,29,2024-07-14,57,그랬나봐,유회승 (N.Flying),4892380,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,30,2024-07-21,59,그랬나봐,유회승 (N.Flying),4598780,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,31,2024-07-28,62,그랬나봐,유회승 (N.Flying),4304342,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,32,2024-08-04,64,그랬나봐,유회승 (N.Flying),4171474,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,33,2024-08-11,67,그랬나봐,유회승 (N.Flying),4041009,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,34,2024-08-18,73,그랬나봐,유회승 (N.Flying),3907085,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,35,2024-08-25,75,그랬나봐,유회승 (N.Flying),3808739,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,36,2024-09-01,88,그랬나봐,유회승 (N.Flying),3490437,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,37,2024-09-08,85,그랬나봐,유회승 (N.Flying),3133816,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,38,2024-09-15,105,그랬나봐,유회승 (N.Flying),2321722,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,39,2024-09-22,108,그랬나봐,유회승 (N.Flying),2478634,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,40,2024-09-29,119,그랬나봐,유회승 (N.Flying),2219663,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,41,2024-10-06,130,그랬나봐,유회승 (N.Flying),2097849,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,42,2024-10-13,151,그랬나봐,유회승 (N.Flying),2001916,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,43,2024-10-20,169,그랬나봐,유회승 (N.Flying),1865117,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,44,2024-10-27,175,그랬나봐,유회승 (N.Flying),1795940,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,45,2024-11-03,175,그랬나봐,유회승 (N.Flying),1767635,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,46,2024-11-10,188,그랬나봐,유회승 (N.Flying),1724094,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,47,2024-11-17,196,그랬나봐,유회승 (N.Flying),1678657,I Think I Did,Yoo Hwe Seung of N.Flying,Lovely Runner,music,lovely-runner__ithinkidid
+2024,19,2024-05-05,115,꿈결같아서,민니 (MINNIE),2789818,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,20,2024-05-12,103,꿈결같아서,민니 (MINNIE),3205560,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,21,2024-05-19,82,꿈결같아서,민니 (MINNIE),4140700,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,22,2024-05-26,66,꿈결같아서,민니 (MINNIE),4860466,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,23,2024-06-02,65,꿈결같아서,민니 (MINNIE),4833404,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,24,2024-06-09,66,꿈결같아서,민니 (MINNIE),4551741,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,25,2024-06-16,80,꿈결같아서,민니 (MINNIE),4068756,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,26,2024-06-23,97,꿈결같아서,민니 (MINNIE),3379255,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,27,2024-06-30,112,꿈결같아서,민니 (MINNIE),2643245,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,28,2024-07-07,125,꿈결같아서,민니 (MINNIE),2329259,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,29,2024-07-14,139,꿈결같아서,민니 (MINNIE),2130431,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,30,2024-07-21,142,꿈결같아서,민니 (MINNIE),1940639,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,31,2024-07-28,163,꿈결같아서,민니 (MINNIE),1701672,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,32,2024-08-04,173,꿈결같아서,민니 (MINNIE),1629032,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,33,2024-08-11,181,꿈결같아서,민니 (MINNIE),1557336,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,34,2024-08-18,196,꿈결같아서,민니 (MINNIE),1506089,Like A Dream,Minnie,Lovely Runner,music,lovely-runner__likeadream
+2024,19,2024-05-05,142,만날테니까,이클립스,2130990,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,20,2024-05-12,131,만날테니까,이클립스,2448141,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,21,2024-05-19,124,만날테니까,이클립스,2510259,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,22,2024-05-26,115,만날테니까,이클립스,2707543,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,23,2024-06-02,119,만날테니까,이클립스,2434025,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,24,2024-06-09,140,만날테니까,이클립스,2063059,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,25,2024-06-16,186,만날테니까,이클립스,1730496,No Fate,Eclipse,Lovely Runner,music,lovely-runner__nofate
+2024,19,2024-05-05,107,Run Run,이클립스,3082433,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,20,2024-05-12,81,Run Run,이클립스,4068751,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,21,2024-05-19,67,Run Run,이클립스,4846361,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,22,2024-05-26,48,Run Run,이클립스,5983879,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,23,2024-06-02,39,Run Run,이클립스,6680152,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,24,2024-06-09,38,Run Run,이클립스,6290573,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,25,2024-06-16,51,Run Run,이클립스,5585090,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,26,2024-06-23,57,Run Run,이클립스,5164450,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,27,2024-06-30,60,Run Run,이클립스,4705445,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,28,2024-07-07,67,Run Run,이클립스,4431932,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,29,2024-07-14,76,Run Run,이클립스,3983764,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,30,2024-07-21,88,Run Run,이클립스,3236128,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,31,2024-07-28,100,Run Run,이클립스,2563070,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,32,2024-08-04,104,Run Run,이클립스,2364475,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,33,2024-08-11,118,Run Run,이클립스,2152528,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,34,2024-08-18,129,Run Run,이클립스,2051665,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,35,2024-08-25,145,Run Run,이클립스,1954115,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,36,2024-09-01,172,Run Run,이클립스,1818320,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,37,2024-09-08,197,Run Run,이클립스,1697469,Run Run,Eclipse,Lovely Runner,music,lovely-runner__runrun
+2024,20,2024-05-12,83,봄눈,10CM,3993949,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,21,2024-05-19,46,봄눈,10CM,6035850,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,22,2024-05-26,34,봄눈,10CM,7250394,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,23,2024-06-02,31,봄눈,10CM,7252758,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,24,2024-06-09,34,봄눈,10CM,6786877,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,25,2024-06-16,38,봄눈,10CM,6110554,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,26,2024-06-23,46,봄눈,10CM,5674810,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,27,2024-06-30,54,봄눈,10CM,5096132,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,28,2024-07-07,57,봄눈,10CM,4801215,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,29,2024-07-14,64,봄눈,10CM,4529254,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,30,2024-07-21,70,봄눈,10CM,4227005,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,31,2024-07-28,74,봄눈,10CM,3974678,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,32,2024-08-04,72,봄눈,10CM,3913471,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,33,2024-08-11,73,봄눈,10CM,3846317,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,34,2024-08-18,78,봄눈,10CM,3701104,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,35,2024-08-25,82,봄눈,10CM,3412488,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,36,2024-09-01,98,봄눈,10CM,2948466,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,37,2024-09-08,113,봄눈,10CM,2518204,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,38,2024-09-15,115,봄눈,10CM,2121927,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,39,2024-09-22,134,봄눈,10CM,2150096,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,40,2024-09-29,145,봄눈,10CM,1963851,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,41,2024-10-06,156,봄눈,10CM,1860534,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,42,2024-10-13,180,봄눈,10CM,1797939,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2025,14,2025-03-30,183,봄눈,10CM,1762565,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2025,15,2025-04-06,155,봄눈,10CM,2014953,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2025,16,2025-04-13,166,봄눈,10CM,1915560,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2025,17,2025-04-20,186,봄눈,10CM,1801588,Spring Snow,10cm,Lovely Runner,music,lovely-runner__springsnow
+2024,19,2024-05-05,138,Star,엔플라잉 (N.Flying),2193410,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,20,2024-05-12,120,Star,엔플라잉 (N.Flying),2674995,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,21,2024-05-19,103,Star,엔플라잉 (N.Flying),3098460,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,22,2024-05-26,86,Star,엔플라잉 (N.Flying),3878434,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,23,2024-06-02,85,Star,엔플라잉 (N.Flying),3825326,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,24,2024-06-09,94,Star,엔플라잉 (N.Flying),3185958,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,25,2024-06-16,117,Star,엔플라잉 (N.Flying),2613055,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,26,2024-06-23,131,Star,엔플라잉 (N.Flying),2247368,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,27,2024-06-30,153,Star,엔플라잉 (N.Flying),1976408,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,28,2024-07-07,165,Star,엔플라잉 (N.Flying),1774248,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,29,2024-07-14,186,Star,엔플라잉 (N.Flying),1670308,Star,N.Flying,Lovely Runner,music,lovely-runner__star
+2024,17,2024-04-21,124,소나기,이클립스,2455666,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,18,2024-04-28,96,소나기,이클립스,3677841,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,19,2024-05-05,18,소나기,이클립스,9399275,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,20,2024-05-12,11,소나기,이클립스,14594139,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,21,2024-05-19,6,소나기,이클립스,17129213,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,22,2024-05-26,5,소나기,이클립스,19710125,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,23,2024-06-02,4,소나기,이클립스,19727278,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,24,2024-06-09,5,소나기,이클립스,18642743,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,25,2024-06-16,5,소나기,이클립스,17372769,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,26,2024-06-23,6,소나기,이클립스,17152857,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,27,2024-06-30,4,소나기,이클립스,16351225,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,28,2024-07-07,5,소나기,이클립스,15711099,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,29,2024-07-14,6,소나기,이클립스,14665235,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,30,2024-07-21,7,소나기,이클립스,13483063,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,31,2024-07-28,9,소나기,이클립스,12496530,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,32,2024-08-04,8,소나기,이클립스,11852795,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,33,2024-08-11,9,소나기,이클립스,11427877,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,34,2024-08-18,10,소나기,이클립스,10963282,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,35,2024-08-25,9,소나기,이클립스,10583073,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,36,2024-09-01,12,소나기,이클립스,10541226,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,37,2024-09-08,11,소나기,이클립스,10239180,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,38,2024-09-15,10,소나기,이클립스,9737819,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,39,2024-09-22,9,소나기,이클립스,10056570,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,40,2024-09-29,10,소나기,이클립스,9524072,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,41,2024-10-06,11,소나기,이클립스,9239660,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,42,2024-10-13,15,소나기,이클립스,9125608,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,43,2024-10-20,13,소나기,이클립스,9426515,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,44,2024-10-27,16,소나기,이클립스,9588351,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,45,2024-11-03,16,소나기,이클립스,9329337,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,46,2024-11-10,17,소나기,이클립스,9091055,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,47,2024-11-17,14,소나기,이클립스,8841333,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,48,2024-11-24,15,소나기,이클립스,9201166,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,49,2024-12-01,17,소나기,이클립스,8763724,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,50,2024-12-08,19,소나기,이클립스,8343788,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,51,2024-12-15,18,소나기,이클립스,8060620,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,52,2024-12-22,19,소나기,이클립스,7682774,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,1,2024-12-29,16,소나기,이클립스,7970594,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,2,2025-01-05,17,소나기,이클립스,8043169,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,3,2025-01-12,19,소나기,이클립스,7893681,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,4,2025-01-19,19,소나기,이클립스,7806378,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,5,2025-01-26,19,소나기,이클립스,6778669,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,6,2025-02-02,24,소나기,이클립스,7266359,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,7,2025-02-09,21,소나기,이클립스,7475877,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,8,2025-02-16,21,소나기,이클립스,7333081,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,9,2025-02-23,24,소나기,이클립스,7217519,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,10,2025-03-02,21,소나기,이클립스,7286108,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,11,2025-03-09,25,소나기,이클립스,7416684,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,12,2025-03-16,25,소나기,이클립스,7232495,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,13,2025-03-23,26,소나기,이클립스,7090818,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,14,2025-03-30,26,소나기,이클립스,6981861,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2025,15,2025-04-06,26,소나기,이클립스,7041772,Sudden Shower,Eclipse,Lovely Runner,music,lovely-runner__suddenshower
+2024,19,2024-05-05,125,You & I,이클립스,2387735,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,20,2024-05-12,118,You & I,이클립스,2787953,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,21,2024-05-19,109,You & I,이클립스,2931378,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,22,2024-05-26,99,You & I,이클립스,3215458,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,23,2024-06-02,101,You & I,이클립스,3071067,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,24,2024-06-09,112,You & I,이클립스,2623996,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,25,2024-06-16,140,You & I,이클립스,2115162,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2024,26,2024-06-23,176,You & I,이클립스,1803564,You & I,Eclipse,Lovely Runner,music,lovely-runner__youi
+2020,18,2020-04-26,113,있어줘요,장덕철,4731176,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,19,2020-05-03,119,있어줘요,장덕철,4371569,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,20,2020-05-10,135,있어줘요,장덕철,3675933,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,21,2020-05-17,132,있어줘요,장덕철,3544396,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,22,2020-05-24,146,있어줘요,장덕철,3370855,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,23,2020-05-31,145,있어줘요,장덕철,3251430,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,24,2020-06-07,162,있어줘요,장덕철,3150213,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,25,2020-06-14,167,있어줘요,장덕철,3024458,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,26,2020-06-21,163,있어줘요,장덕철,2953549,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,27,2020-06-28,176,있어줘요,장덕철,2852120,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,28,2020-07-05,170,있어줘요,장덕철,2769598,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,29,2020-07-12,164,있어줘요,장덕철,2747586,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,30,2020-07-19,160,있어줘요,장덕철,2632808,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,31,2020-07-26,164,있어줘요,장덕철,2528765,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,32,2020-08-02,161,있어줘요,장덕철,2415031,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,33,2020-08-09,165,있어줘요,장덕철,2444605,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,34,2020-08-16,169,있어줘요,장덕철,2359069,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,35,2020-08-23,169,있어줘요,장덕철,2262039,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,36,2020-08-30,167,있어줘요,장덕철,2247652,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,37,2020-09-06,173,있어줘요,장덕철,2268486,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,38,2020-09-13,174,있어줘요,장덕철,2331848,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,39,2020-09-20,179,있어줘요,장덕철,2395220,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,40,2020-09-27,185,있어줘요,장덕철,2249923,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2020,41,2020-10-04,187,있어줘요,장덕철,2325690,Be There,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__bethere
+2021,2,2021-01-03,103,첫사랑 (Feat. SOLE (쏠)),정준일,3662945,First Love,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__firstlove
+2021,3,2021-01-10,136,첫사랑 (Feat. SOLE (쏠)),정준일,2480850,First Love,Lee So Young (이소영),A Piece of Your Mind,,a-piece-of-your-mind__firstlove
+2019,24,2019-06-09,106,BAND,"창모, Hash Swan, ASH ISLAND, 김효은",5734630,Bad,Ahn Eun Jung (안은정),About Time,,about-time__bad
+2019,25,2019-06-16,120,BAND,"창모, Hash Swan, ASH ISLAND, 김효은",4297651,Bad,Ahn Eun Jung (안은정),About Time,,about-time__bad
+2019,26,2019-06-23,65,BAND,"창모, Hash Swan, ASH ISLAND, 김효은",9345357,Bad,Ahn Eun Jung (안은정),About Time,,about-time__bad
+2019,27,2019-06-30,50,BAND,"창모, Hash Swan, ASH ISLAND, 김효은",12643709,Bad,Ahn Eun Jung (안은정),About Time,,about-time__bad
+2019,28,2019-07-07,51,BAND,"창모, Hash Swan, ASH ISLAND, 김효은",11232165,Bad,Ahn Eun Jung (안은정),About Time,,about-time__bad
+2019,8,2019-02-17,140,In the Rain,윤지성,4359767,In The Rain,Hansalchae,Backflow,,backflow__intherain
+2019,9,2019-02-24,157,In the Rain,윤지성,3728322,In The Rain,Hansalchae,Backflow,,backflow__intherain
+2022,41,2022-10-02,97,HELLO,TREASURE (트레저),4181645,Hello,So Ka Eui (서가의),Bad and Crazy,,bad-and-crazy__hello
+2022,42,2022-10-09,170,HELLO,TREASURE (트레저),2289084,Hello,So Ka Eui (서가의),Bad and Crazy,,bad-and-crazy__hello
+2019,1,2018-12-30,93,You,멜로망스(Melomance),5877673,You,Cha Yeo Wool,Bravo My Life (2017),,bravo-my-life__you
+2019,2,2019-01-06,93,You,멜로망스(Melomance),5916458,You,Cha Yeo Wool,Bravo My Life (2017),,bravo-my-life__you
+2025,32,2025-08-03,199,Pretender,Official Hige Dandism,1430127,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,35,2025-08-24,168,Pretender,Official Hige Dandism,1750696,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,36,2025-08-31,160,Pretender,Official Hige Dandism,1932016,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,37,2025-09-07,134,Pretender,Official Hige Dandism,2176097,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,38,2025-09-14,111,Pretender,Official Hige Dandism,2587235,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,39,2025-09-21,102,Pretender,Official Hige Dandism,2847663,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,40,2025-09-28,101,Pretender,Official Hige Dandism,2867588,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,41,2025-10-05,97,Pretender,Official Hige Dandism,2663271,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,42,2025-10-12,95,Pretender,Official Hige Dandism,2927704,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,43,2025-10-19,106,Pretender,Official Hige Dandism,2881821,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,44,2025-10-26,106,Pretender,Official Hige Dandism,2687667,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,45,2025-11-02,108,Pretender,Official Hige Dandism,2603549,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,46,2025-11-09,107,Pretender,Official Hige Dandism,2500423,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,47,2025-11-16,110,Pretender,Official Hige Dandism,2440923,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,48,2025-11-23,106,Pretender,Official Hige Dandism,2518009,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,49,2025-11-30,110,Pretender,Official Hige Dandism,2515467,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,50,2025-12-07,111,Pretender,Official Hige Dandism,2603452,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,51,2025-12-14,103,Pretender,Official Hige Dandism,3037703,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2025,52,2025-12-21,105,Pretender,Official Hige Dandism,2913615,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,1,2025-12-28,96,Pretender,Official Hige Dandism,2888146,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,2,2026-01-04,95,Pretender,Official Hige Dandism,2948420,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,3,2026-01-11,99,Pretender,Official Hige Dandism,2875992,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,4,2026-01-18,99,Pretender,Official Hige Dandism,2727093,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,5,2026-01-25,104,Pretender,Official Hige Dandism,2674166,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,6,2026-02-01,103,Pretender,Official Hige Dandism,2660105,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,7,2026-02-08,104,Pretender,Official Hige Dandism,2735108,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,8,2026-02-15,100,Pretender,Official Hige Dandism,2676797,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,9,2026-02-22,110,Pretender,Official Hige Dandism,2732610,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,10,2026-03-01,107,Pretender,Official Hige Dandism,2554764,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,11,2026-03-08,106,Pretender,Official Hige Dandism,2701783,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,12,2026-03-15,113,Pretender,Official Hige Dandism,2886934,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,13,2026-03-22,114,Pretender,Official Hige Dandism,2856283,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,14,2026-03-29,116,Pretender,Official Hige Dandism,2878826,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,15,2026-04-05,120,Pretender,Official Hige Dandism,2876659,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,16,2026-04-12,102,Pretender,Official Hige Dandism,3101784,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,17,2026-04-19,98,Pretender,Official Hige Dandism,3212822,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,18,2026-04-26,86,Pretender,Official Hige Dandism,3157893,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,19,2026-05-03,83,Pretender,Official Hige Dandism,3145381,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2026,20,2026-05-10,82,Pretender,Official Hige Dandism,3364635,The Pretender,Yoon Chae Young (윤채영),Dear Hongrang,,dear-hongrang__thepretender
+2023,29,2023-07-16,121,The Planet,방탄소년단,3187028,The Plan,Yoo Han Na (유한나),Delightfully Deceitful,,delightfully-deceitful__theplan
+2023,30,2023-07-23,120,The Planet,방탄소년단,3057467,The Plan,Yoo Han Na (유한나),Delightfully Deceitful,,delightfully-deceitful__theplan
+2023,31,2023-07-30,116,The Planet,방탄소년단,2947445,The Plan,Yoo Han Na (유한나),Delightfully Deceitful,,delightfully-deceitful__theplan
+2023,32,2023-08-06,120,The Planet,방탄소년단,2771080,The Plan,Yoo Han Na (유한나),Delightfully Deceitful,,delightfully-deceitful__theplan
+2023,46,2023-11-12,200,Discord,QWER,1752835,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2023,47,2023-11-19,141,Discord,QWER,2211500,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2023,48,2023-11-26,94,Discord,QWER,3293706,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2023,49,2023-12-03,44,Discord,QWER,5304562,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2023,50,2023-12-10,34,Discord,QWER,5782040,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2023,51,2023-12-17,37,Discord,QWER,5584427,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2023,52,2023-12-24,35,Discord,QWER,5683703,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,1,2023-12-31,24,Discord,QWER,6196445,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,2,2024-01-07,24,Discord,QWER,6230877,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,3,2024-01-14,25,Discord,QWER,6290398,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,4,2024-01-21,26,Discord,QWER,6212453,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,5,2024-01-28,33,Discord,QWER,5998752,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,6,2024-02-04,37,Discord,QWER,5686785,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,7,2024-02-11,39,Discord,QWER,5434786,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,8,2024-02-18,49,Discord,QWER,5106143,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,9,2024-02-25,61,Discord,QWER,4939161,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,10,2024-03-03,55,Discord,QWER,4844774,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,11,2024-03-10,60,Discord,QWER,4739283,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,12,2024-03-17,63,Discord,QWER,4572755,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,13,2024-03-24,73,Discord,QWER,4199709,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,14,2024-03-31,90,Discord,QWER,3741009,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2024,15,2024-04-07,99,Discord,QWER,3527736,Discord,Park In Young (박인영),Divorce Attorney Shin,,divorce-attorney-shin__discord
+2021,5,2021-01-24,106,아파,양다일,3398265,Hurt,Gilgubongu,Do Do Sol Sol La La Sol,,do-do-sol-sol-la-la-sol__hurt
+2021,6,2021-01-31,172,아파,양다일,2061887,Hurt,Gilgubongu,Do Do Sol Sol La La Sol,,do-do-sol-sol-la-la-sol__hurt
+2022,39,2022-09-18,161,너와 나 사이,태연 (TAEYEON),2562245,Between You And Me,Lee Da Hee (이다희),Fly Again,,fly-again__betweenyouandme
+2022,40,2022-09-25,150,너와 나 사이,태연 (TAEYEON),2688236,Between You And Me,Lee Da Hee (이다희),Fly Again,,fly-again__betweenyouandme
+2020,21,2020-05-17,101,"사랑, 하자",수호 (SUHO),4741493,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2020,22,2020-05-24,123,"사랑, 하자",수호 (SUHO),4147957,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2020,23,2020-05-31,125,"사랑, 하자",수호 (SUHO),3769698,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2020,24,2020-06-07,125,"사랑, 하자",수호 (SUHO),3731071,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2020,25,2020-06-14,145,"사랑, 하자",수호 (SUHO),3316008,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2020,26,2020-06-21,192,"사랑, 하자",수호 (SUHO),2608634,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2021,17,2021-04-18,116,사랑하자,SG 워너비,3840450,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2021,18,2021-04-25,114,사랑하자,SG 워너비,3547652,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2021,19,2021-05-02,126,사랑하자,SG 워너비,3027801,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2021,20,2021-05-09,146,사랑하자,SG 워너비,2631447,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2021,21,2021-05-16,172,사랑하자,SG 워너비,2273423,Let's Make Love,"Lee Joon Young, So Yun (소연) of LABOUM",Good Casting,,good-casting__letsmakelove
+2020,13,2020-03-22,89,아로하,조정석,5737875,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,14,2020-03-29,9,아로하,조정석,19712145,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,15,2020-04-05,5,아로하,조정석,23546000,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,16,2020-04-12,1,아로하,조정석,38780656,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,17,2020-04-19,1,아로하,조정석,42758247,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,18,2020-04-26,1,아로하,조정석,42478473,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,19,2020-05-03,2,아로하,조정석,40692717,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,20,2020-05-10,3,아로하,조정석,38517131,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,21,2020-05-17,2,아로하,조정석,37825017,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,22,2020-05-24,3,아로하,조정석,37994429,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,23,2020-05-31,3,아로하,조정석,36538824,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,24,2020-06-07,2,아로하,조정석,33057474,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,25,2020-06-14,3,아로하,조정석,30555114,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,26,2020-06-21,4,아로하,조정석,28162395,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,27,2020-06-28,6,아로하,조정석,26230916,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,28,2020-07-05,7,아로하,조정석,24450762,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,29,2020-07-12,8,아로하,조정석,23180581,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,30,2020-07-19,9,아로하,조정석,22835061,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,31,2020-07-26,11,아로하,조정석,21933410,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,32,2020-08-02,14,아로하,조정석,20076243,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,33,2020-08-09,14,아로하,조정석,19603295,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,34,2020-08-16,14,아로하,조정석,18536821,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,35,2020-08-23,15,아로하,조정석,16656878,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,36,2020-08-30,15,아로하,조정석,15808344,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,37,2020-09-06,16,아로하,조정석,15331573,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,38,2020-09-13,14,아로하,조정석,15719884,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,39,2020-09-20,12,아로하,조정석,15401276,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,40,2020-09-27,12,아로하,조정석,14271113,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,41,2020-10-04,13,아로하,조정석,14381415,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,42,2020-10-11,16,아로하,조정석,14352443,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,43,2020-10-18,18,아로하,조정석,13640504,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,44,2020-10-25,20,아로하,조정석,13011080,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,45,2020-11-01,22,아로하,조정석,12360386,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,46,2020-11-08,25,아로하,조정석,12036656,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,47,2020-11-15,28,아로하,조정석,11219113,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,48,2020-11-22,36,아로하,조정석,10353697,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,49,2020-11-29,34,아로하,조정석,9901072,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,50,2020-12-06,39,아로하,조정석,9339953,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,51,2020-12-13,42,아로하,조정석,8400317,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,52,2020-12-20,48,아로하,조정석,7937647,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,1,2020-12-27,38,아로하,조정석,7971174,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,2,2021-01-03,36,아로하,조정석,7655559,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,3,2021-01-10,34,아로하,조정석,7795668,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,4,2021-01-17,32,아로하,조정석,7863817,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,5,2021-01-24,33,아로하,조정석,7730076,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,6,2021-01-31,38,아로하,조정석,7633547,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,7,2021-02-07,42,아로하,조정석,7317458,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,8,2021-02-14,40,아로하,조정석,7788800,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,9,2021-02-21,41,아로하,조정석,7936222,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,10,2021-02-28,42,아로하,조정석,7454449,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,11,2021-03-07,45,아로하,조정석,7733967,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,12,2021-03-14,47,아로하,조정석,7862858,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2021,13,2021-03-21,55,아로하,조정석,7740896,Aloha,Jo Jung Suk,Hospital Playlist,,hospital-playlist__aloha
+2020,15,2020-04-05,132,그대 고운 내사랑,어반 자카파 (Urban Zakapa),3778981,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,16,2020-04-12,45,그대 고운 내사랑,어반 자카파 (Urban Zakapa),8845949,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,17,2020-04-19,31,그대 고운 내사랑,어반 자카파 (Urban Zakapa),10059369,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,18,2020-04-26,29,그대 고운 내사랑,어반 자카파 (Urban Zakapa),11448120,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,19,2020-05-03,31,그대 고운 내사랑,어반 자카파 (Urban Zakapa),11468434,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,20,2020-05-10,28,그대 고운 내사랑,어반 자카파 (Urban Zakapa),12115392,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,21,2020-05-17,19,그대 고운 내사랑,어반 자카파 (Urban Zakapa),14249405,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,22,2020-05-24,12,그대 고운 내사랑,어반 자카파 (Urban Zakapa),16643200,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,23,2020-05-31,12,그대 고운 내사랑,어반 자카파 (Urban Zakapa),17379955,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,24,2020-06-07,19,그대 고운 내사랑,어반 자카파 (Urban Zakapa),14476157,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,25,2020-06-14,24,그대 고운 내사랑,어반 자카파 (Urban Zakapa),12353885,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,26,2020-06-21,33,그대 고운 내사랑,어반 자카파 (Urban Zakapa),10843099,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,27,2020-06-28,40,그대 고운 내사랑,어반 자카파 (Urban Zakapa),9563170,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,28,2020-07-05,45,그대 고운 내사랑,어반 자카파 (Urban Zakapa),8731410,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,29,2020-07-12,56,그대 고운 내사랑,어반 자카파 (Urban Zakapa),8355256,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,30,2020-07-19,59,그대 고운 내사랑,어반 자카파 (Urban Zakapa),7890297,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,31,2020-07-26,60,그대 고운 내사랑,어반 자카파 (Urban Zakapa),7475159,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,32,2020-08-02,72,그대 고운 내사랑,어반 자카파 (Urban Zakapa),6688736,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,33,2020-08-09,80,그대 고운 내사랑,어반 자카파 (Urban Zakapa),6444485,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,34,2020-08-16,85,그대 고운 내사랑,어반 자카파 (Urban Zakapa),5985997,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,35,2020-08-23,93,그대 고운 내사랑,어반 자카파 (Urban Zakapa),5248463,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,36,2020-08-30,95,그대 고운 내사랑,어반 자카파 (Urban Zakapa),4814233,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,37,2020-09-06,96,그대 고운 내사랑,어반 자카파 (Urban Zakapa),4709949,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,38,2020-09-13,96,그대 고운 내사랑,어반 자카파 (Urban Zakapa),4818141,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,39,2020-09-20,97,그대 고운 내사랑,어반 자카파 (Urban Zakapa),4717063,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,40,2020-09-27,121,그대 고운 내사랑,어반 자카파 (Urban Zakapa),3510855,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,41,2020-10-04,138,그대 고운 내사랑,어반 자카파 (Urban Zakapa),3128699,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,42,2020-10-11,155,그대 고운 내사랑,어반 자카파 (Urban Zakapa),2862171,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,43,2020-10-18,175,그대 고운 내사랑,어반 자카파 (Urban Zakapa),2627005,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,44,2020-10-25,171,그대 고운 내사랑,어반 자카파 (Urban Zakapa),2474224,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,45,2020-11-01,189,그대 고운 내사랑,어반 자카파 (Urban Zakapa),2307647,Beautiful My Love,Urban Zakapa,Hospital Playlist,,hospital-playlist__beautifulmylove
+2020,23,2020-05-31,194,캐논 (Canon) (Drama Ver.),미도와 파라솔,2564483,Canon (Drama Ver.),Mido and Parasol,Hospital Playlist,,hospital-playlist__canondramaver
+2020,14,2020-03-29,138,화려하지 않은 고백,규현 (KYUHYUN),3396243,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,15,2020-04-05,74,화려하지 않은 고백,규현 (KYUHYUN),6602267,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,16,2020-04-12,65,화려하지 않은 고백,규현 (KYUHYUN),7048465,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,17,2020-04-19,52,화려하지 않은 고백,규현 (KYUHYUN),8115121,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,18,2020-04-26,39,화려하지 않은 고백,규현 (KYUHYUN),9871628,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,19,2020-05-03,34,화려하지 않은 고백,규현 (KYUHYUN),10546860,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,20,2020-05-10,33,화려하지 않은 고백,규현 (KYUHYUN),11527031,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,21,2020-05-17,15,화려하지 않은 고백,규현 (KYUHYUN),15996313,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,22,2020-05-24,8,화려하지 않은 고백,규현 (KYUHYUN),19054227,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,23,2020-05-31,9,화려하지 않은 고백,규현 (KYUHYUN),20009914,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,24,2020-06-07,11,화려하지 않은 고백,규현 (KYUHYUN),17273174,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,25,2020-06-14,17,화려하지 않은 고백,규현 (KYUHYUN),15043289,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,26,2020-06-21,26,화려하지 않은 고백,규현 (KYUHYUN),13074425,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,27,2020-06-28,31,화려하지 않은 고백,규현 (KYUHYUN),11568596,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,28,2020-07-05,35,화려하지 않은 고백,규현 (KYUHYUN),10694582,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,29,2020-07-12,38,화려하지 않은 고백,규현 (KYUHYUN),10178347,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,30,2020-07-19,40,화려하지 않은 고백,규현 (KYUHYUN),9719150,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,31,2020-07-26,40,화려하지 않은 고백,규현 (KYUHYUN),9387268,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,32,2020-08-02,53,화려하지 않은 고백,규현 (KYUHYUN),8524526,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,33,2020-08-09,57,화려하지 않은 고백,규현 (KYUHYUN),8288722,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,34,2020-08-16,59,화려하지 않은 고백,규현 (KYUHYUN),7908578,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,35,2020-08-23,61,화려하지 않은 고백,규현 (KYUHYUN),7474561,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,36,2020-08-30,63,화려하지 않은 고백,규현 (KYUHYUN),6959728,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,37,2020-09-06,66,화려하지 않은 고백,규현 (KYUHYUN),6718798,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,38,2020-09-13,66,화려하지 않은 고백,규현 (KYUHYUN),6892276,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,39,2020-09-20,70,화려하지 않은 고백,규현 (KYUHYUN),6754865,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,40,2020-09-27,74,화려하지 않은 고백,규현 (KYUHYUN),5828542,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,41,2020-10-04,81,화려하지 않은 고백,규현 (KYUHYUN),6023973,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,42,2020-10-11,78,화려하지 않은 고백,규현 (KYUHYUN),6040973,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,43,2020-10-18,89,화려하지 않은 고백,규현 (KYUHYUN),6067254,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,44,2020-10-25,93,화려하지 않은 고백,규현 (KYUHYUN),5808005,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,45,2020-11-01,100,화려하지 않은 고백,규현 (KYUHYUN),5590905,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,46,2020-11-08,102,화려하지 않은 고백,규현 (KYUHYUN),5530961,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,47,2020-11-15,112,화려하지 않은 고백,규현 (KYUHYUN),4630327,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,48,2020-11-22,123,화려하지 않은 고백,규현 (KYUHYUN),3359997,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,49,2020-11-29,140,화려하지 않은 고백,규현 (KYUHYUN),3003897,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,50,2020-12-06,162,화려하지 않은 고백,규현 (KYUHYUN),2749763,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,51,2020-12-13,174,화려하지 않은 고백,규현 (KYUHYUN),2444821,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,52,2020-12-20,191,화려하지 않은 고백,규현 (KYUHYUN),2221354,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2021,1,2020-12-27,173,화려하지 않은 고백,규현 (KYUHYUN),2111740,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2021,2,2021-01-03,184,화려하지 않은 고백,규현 (KYUHYUN),1879354,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2021,3,2021-01-10,187,화려하지 않은 고백,규현 (KYUHYUN),1901916,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2021,4,2021-01-17,198,화려하지 않은 고백,규현 (KYUHYUN),1858209,Confession Is Not Flashy,Cho Kyu Hyun,Hospital Playlist,,hospital-playlist__confessionisnotflashy
+2020,24,2020-06-07,3,사랑하게 될 줄 알았어,전미도,32366469,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,25,2020-06-14,4,사랑하게 될 줄 알았어,전미도,27850842,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,26,2020-06-21,5,사랑하게 될 줄 알았어,전미도,24551763,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,27,2020-06-28,9,사랑하게 될 줄 알았어,전미도,22321692,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,28,2020-07-05,11,사랑하게 될 줄 알았어,전미도,20399195,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,29,2020-07-12,11,사랑하게 될 줄 알았어,전미도,19202420,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,30,2020-07-19,12,사랑하게 될 줄 알았어,전미도,18380155,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,31,2020-07-26,14,사랑하게 될 줄 알았어,전미도,17368127,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,32,2020-08-02,19,사랑하게 될 줄 알았어,전미도,15670664,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,33,2020-08-09,19,사랑하게 될 줄 알았어,전미도,15177772,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,34,2020-08-16,24,사랑하게 될 줄 알았어,전미도,13993877,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,35,2020-08-23,27,사랑하게 될 줄 알았어,전미도,12344567,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,36,2020-08-30,29,사랑하게 될 줄 알았어,전미도,11731437,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,37,2020-09-06,29,사랑하게 될 줄 알았어,전미도,11559947,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,38,2020-09-13,30,사랑하게 될 줄 알았어,전미도,11707528,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,39,2020-09-20,32,사랑하게 될 줄 알았어,전미도,11376336,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,40,2020-09-27,34,사랑하게 될 줄 알았어,전미도,10073049,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,41,2020-10-04,37,사랑하게 될 줄 알았어,전미도,10245173,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,42,2020-10-11,37,사랑하게 될 줄 알았어,전미도,10118029,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,43,2020-10-18,42,사랑하게 될 줄 알았어,전미도,9736365,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,44,2020-10-25,44,사랑하게 될 줄 알았어,전미도,9285623,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,45,2020-11-01,49,사랑하게 될 줄 알았어,전미도,8818479,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,46,2020-11-08,54,사랑하게 될 줄 알았어,전미도,8577286,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,47,2020-11-15,59,사랑하게 될 줄 알았어,전미도,8125643,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,48,2020-11-22,68,사랑하게 될 줄 알았어,전미도,7447503,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,49,2020-11-29,71,사랑하게 될 줄 알았어,전미도,6989004,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,50,2020-12-06,76,사랑하게 될 줄 알았어,전미도,6503767,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,51,2020-12-13,87,사랑하게 될 줄 알았어,전미도,5721961,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,52,2020-12-20,89,사랑하게 될 줄 알았어,전미도,5180462,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,1,2020-12-27,86,사랑하게 될 줄 알았어,전미도,5135855,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,2,2021-01-03,86,사랑하게 될 줄 알았어,전미도,4954176,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,3,2021-01-10,84,사랑하게 될 줄 알았어,전미도,4965809,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,4,2021-01-17,84,사랑하게 될 줄 알았어,전미도,4993704,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,5,2021-01-24,92,사랑하게 될 줄 알았어,전미도,4831041,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,6,2021-01-31,93,사랑하게 될 줄 알았어,전미도,4868525,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,7,2021-02-07,96,사랑하게 될 줄 알았어,전미도,4478333,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,8,2021-02-14,90,사랑하게 될 줄 알았어,전미도,4960782,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,9,2021-02-21,95,사랑하게 될 줄 알았어,전미도,4981083,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,10,2021-02-28,97,사랑하게 될 줄 알았어,전미도,4623763,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,11,2021-03-07,98,사랑하게 될 줄 알았어,전미도,4710689,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,12,2021-03-14,102,사랑하게 될 줄 알았어,전미도,4712467,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,13,2021-03-21,111,사랑하게 될 줄 알았어,전미도,4380297,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,14,2021-03-28,127,사랑하게 될 줄 알았어,전미도,3187078,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,15,2021-04-04,128,사랑하게 될 줄 알았어,전미도,2997418,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,16,2021-04-11,136,사랑하게 될 줄 알았어,전미도,2746536,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,17,2021-04-18,155,사랑하게 될 줄 알았어,전미도,2562519,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,18,2021-04-25,152,사랑하게 될 줄 알았어,전미도,2398358,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,19,2021-05-02,150,사랑하게 될 줄 알았어,전미도,2423339,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,20,2021-05-09,165,사랑하게 될 줄 알았어,전미도,2306060,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2021,21,2021-05-16,182,사랑하게 될 줄 알았어,전미도,2151325,I Knew I Love,Jun Mi Do,Hospital Playlist,,hospital-playlist__iknewilove
+2020,16,2020-04-12,141,시청 앞 지하철 역에서,곽진언,3269629,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,17,2020-04-19,55,시청 앞 지하철 역에서,곽진언,7929092,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,18,2020-04-26,63,시청 앞 지하철 역에서,곽진언,7468218,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,19,2020-05-03,74,시청 앞 지하철 역에서,곽진언,6434132,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,20,2020-05-10,84,시청 앞 지하철 역에서,곽진언,5936666,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,21,2020-05-17,73,시청 앞 지하철 역에서,곽진언,6403140,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,22,2020-05-24,65,시청 앞 지하철 역에서,곽진언,7366223,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,23,2020-05-31,57,시청 앞 지하철 역에서,곽진언,7945262,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,24,2020-06-07,78,시청 앞 지하철 역에서,곽진언,5839104,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,25,2020-06-14,111,시청 앞 지하철 역에서,곽진언,4144700,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,26,2020-06-21,134,시청 앞 지하철 역에서,곽진언,3459320,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,27,2020-06-28,171,시청 앞 지하철 역에서,곽진언,2905446,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,28,2020-07-05,196,시청 앞 지하철 역에서,곽진언,2507193,In Front of City Hall at the Subway Station,Kwak Jin Eon,Hospital Playlist,,hospital-playlist__infrontofcityhallatthesubwaystation
+2020,12,2020-03-15,143,좋은 사람 있으면 소개시켜줘,조이 (JOY),3409303,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,13,2020-03-22,29,좋은 사람 있으면 소개시켜줘,조이 (JOY),10341075,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,14,2020-03-29,18,좋은 사람 있으면 소개시켜줘,조이 (JOY),12739770,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,15,2020-04-05,14,좋은 사람 있으면 소개시켜줘,조이 (JOY),14489665,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,16,2020-04-12,12,좋은 사람 있으면 소개시켜줘,조이 (JOY),16714883,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,17,2020-04-19,10,좋은 사람 있으면 소개시켜줘,조이 (JOY),17990106,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,18,2020-04-26,10,좋은 사람 있으면 소개시켜줘,조이 (JOY),19121354,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,19,2020-05-03,11,좋은 사람 있으면 소개시켜줘,조이 (JOY),18655100,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,20,2020-05-10,11,좋은 사람 있으면 소개시켜줘,조이 (JOY),18584869,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,21,2020-05-17,6,좋은 사람 있으면 소개시켜줘,조이 (JOY),20581906,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,22,2020-05-24,7,좋은 사람 있으면 소개시켜줘,조이 (JOY),22132276,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,23,2020-05-31,8,좋은 사람 있으면 소개시켜줘,조이 (JOY),21992967,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,24,2020-06-07,8,좋은 사람 있으면 소개시켜줘,조이 (JOY),19612125,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,25,2020-06-14,10,좋은 사람 있으면 소개시켜줘,조이 (JOY),17600504,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,26,2020-06-21,14,좋은 사람 있으면 소개시켜줘,조이 (JOY),15731319,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,27,2020-06-28,18,좋은 사람 있으면 소개시켜줘,조이 (JOY),14276669,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,28,2020-07-05,23,좋은 사람 있으면 소개시켜줘,조이 (JOY),13915638,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,29,2020-07-12,25,좋은 사람 있으면 소개시켜줘,조이 (JOY),13202238,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,30,2020-07-19,27,좋은 사람 있으면 소개시켜줘,조이 (JOY),12605849,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,31,2020-07-26,31,좋은 사람 있으면 소개시켜줘,조이 (JOY),12006129,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,32,2020-08-02,39,좋은 사람 있으면 소개시켜줘,조이 (JOY),10957577,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,33,2020-08-09,40,좋은 사람 있으면 소개시켜줘,조이 (JOY),10726699,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,34,2020-08-16,43,좋은 사람 있으면 소개시켜줘,조이 (JOY),10154634,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,35,2020-08-23,48,좋은 사람 있으면 소개시켜줘,조이 (JOY),9049046,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,36,2020-08-30,48,좋은 사람 있으면 소개시켜줘,조이 (JOY),8402432,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,37,2020-09-06,48,좋은 사람 있으면 소개시켜줘,조이 (JOY),8393867,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,38,2020-09-13,52,좋은 사람 있으면 소개시켜줘,조이 (JOY),8705225,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,39,2020-09-20,54,좋은 사람 있으면 소개시켜줘,조이 (JOY),8531707,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,40,2020-09-27,56,좋은 사람 있으면 소개시켜줘,조이 (JOY),7513238,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,41,2020-10-04,57,좋은 사람 있으면 소개시켜줘,조이 (JOY),7770891,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,42,2020-10-11,64,좋은 사람 있으면 소개시켜줘,조이 (JOY),7608313,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,43,2020-10-18,69,좋은 사람 있으면 소개시켜줘,조이 (JOY),7408860,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,44,2020-10-25,73,좋은 사람 있으면 소개시켜줘,조이 (JOY),7076098,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,45,2020-11-01,80,좋은 사람 있으면 소개시켜줘,조이 (JOY),6659361,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,46,2020-11-08,87,좋은 사람 있으면 소개시켜줘,조이 (JOY),6447525,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,47,2020-11-15,95,좋은 사람 있으면 소개시켜줘,조이 (JOY),6100161,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,48,2020-11-22,94,좋은 사람 있으면 소개시켜줘,조이 (JOY),5600205,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,49,2020-11-29,99,좋은 사람 있으면 소개시켜줘,조이 (JOY),5249953,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,50,2020-12-06,121,좋은 사람 있으면 소개시켜줘,조이 (JOY),3928931,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,51,2020-12-13,138,좋은 사람 있으면 소개시켜줘,조이 (JOY),3153863,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,52,2020-12-20,145,좋은 사람 있으면 소개시켜줘,조이 (JOY),2789403,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,1,2020-12-27,132,좋은 사람 있으면 소개시켜줘,조이 (JOY),2621490,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,2,2021-01-03,137,좋은 사람 있으면 소개시켜줘,조이 (JOY),2309694,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,3,2021-01-10,147,좋은 사람 있으면 소개시켜줘,조이 (JOY),2304345,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,4,2021-01-17,157,좋은 사람 있으면 소개시켜줘,조이 (JOY),2253601,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,5,2021-01-24,159,좋은 사람 있으면 소개시켜줘,조이 (JOY),2165084,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,6,2021-01-31,170,좋은 사람 있으면 소개시켜줘,조이 (JOY),2077142,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,7,2021-02-07,176,좋은 사람 있으면 소개시켜줘,조이 (JOY),1942597,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,8,2021-02-14,165,좋은 사람 있으면 소개시켜줘,조이 (JOY),2044948,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,9,2021-02-21,173,좋은 사람 있으면 소개시켜줘,조이 (JOY),2084154,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,10,2021-02-28,194,좋은 사람 있으면 소개시켜줘,조이 (JOY),1925240,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,11,2021-03-07,190,좋은 사람 있으면 소개시켜줘,조이 (JOY),2023819,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2021,12,2021-03-14,199,좋은 사람 있으면 소개시켜줘,조이 (JOY),1960223,Introduce Me A Good Person,Joy,Hospital Playlist,,hospital-playlist__introducemeagoodperson
+2020,14,2020-03-29,110,Lonely Night,권진아,4970484,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,15,2020-04-05,83,Lonely Night,권진아,6013519,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,16,2020-04-12,70,Lonely Night,권진아,6862740,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,17,2020-04-19,51,Lonely Night,권진아,8172193,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,18,2020-04-26,45,Lonely Night,권진아,9211095,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,19,2020-05-03,46,Lonely Night,권진아,9386850,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,20,2020-05-10,47,Lonely Night,권진아,9062614,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,21,2020-05-17,43,Lonely Night,권진아,9723913,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,22,2020-05-24,36,Lonely Night,권진아,10748695,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,23,2020-05-31,35,Lonely Night,권진아,10721801,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,24,2020-06-07,47,Lonely Night,권진아,8971178,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,25,2020-06-14,60,Lonely Night,권진아,7530333,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,26,2020-06-21,71,Lonely Night,권진아,6167914,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,27,2020-06-28,83,Lonely Night,권진아,5177090,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,28,2020-07-05,106,Lonely Night,권진아,4093264,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,29,2020-07-12,113,Lonely Night,권진아,3641577,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,30,2020-07-19,127,Lonely Night,권진아,3181864,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,32,2020-08-02,162,Lonely Night,권진아,2408271,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,33,2020-08-09,182,Lonely Night,권진아,2276320,Lonely Night,Kwon Jin Ah,Hospital Playlist,,hospital-playlist__lonelynight
+2020,22,2020-05-24,44,"너에게 난, 나에게 넌",미도와 파라솔,9428724,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,23,2020-05-31,6,"너에게 난, 나에게 넌",미도와 파라솔,24038124,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,24,2020-06-07,9,"너에게 난, 나에게 넌",미도와 파라솔,19240826,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,25,2020-06-14,13,"너에게 난, 나에게 넌",미도와 파라솔,16267292,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,26,2020-06-21,24,"너에게 난, 나에게 넌",미도와 파라솔,13848718,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,27,2020-06-28,28,"너에게 난, 나에게 넌",미도와 파라솔,12125510,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,28,2020-07-05,32,"너에게 난, 나에게 넌",미도와 파라솔,11076056,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,29,2020-07-12,37,"너에게 난, 나에게 넌",미도와 파라솔,10460924,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,30,2020-07-19,39,"너에게 난, 나에게 넌",미도와 파라솔,9729442,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,31,2020-07-26,46,"너에게 난, 나에게 넌",미도와 파라솔,9073277,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,32,2020-08-02,59,"너에게 난, 나에게 넌",미도와 파라솔,8004381,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,33,2020-08-09,59,"너에게 난, 나에게 넌",미도와 파라솔,7706497,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,34,2020-08-16,61,"너에게 난, 나에게 넌",미도와 파라솔,7372841,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,35,2020-08-23,68,"너에게 난, 나에게 넌",미도와 파라솔,6609881,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,36,2020-08-30,74,"너에게 난, 나에게 넌",미도와 파라솔,5972321,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,37,2020-09-06,86,"너에게 난, 나에게 넌",미도와 파라솔,5576264,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,38,2020-09-13,87,"너에게 난, 나에게 넌",미도와 파라솔,5525262,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,39,2020-09-20,95,"너에게 난, 나에게 넌",미도와 파라솔,5206478,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,40,2020-09-27,98,"너에게 난, 나에게 넌",미도와 파라솔,4536474,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,41,2020-10-04,126,"너에게 난, 나에게 넌",미도와 파라솔,3526475,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,42,2020-10-11,137,"너에게 난, 나에게 넌",미도와 파라솔,3155481,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,43,2020-10-18,165,"너에게 난, 나에게 넌",미도와 파라솔,2834570,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,44,2020-10-25,163,"너에게 난, 나에게 넌",미도와 파라솔,2588332,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,45,2020-11-01,182,"너에게 난, 나에게 넌",미도와 파라솔,2347379,"Me to You, You to Me",Mido and Parasol,Hospital Playlist,,hospital-playlist__metoyouyoutome
+2020,20,2020-05-10,147,밤이 깊었네 (Drama Ver.),미도와 파라솔,3492459,Oh! What a Shiny Night (Drama Ver.,Mido and Parasol,Hospital Playlist,,hospital-playlist__ohwhatashinynightdramaver
+2020,21,2020-05-17,59,밤이 깊었네 (Drama Ver.),미도와 파라솔,7901199,Oh! What a Shiny Night (Drama Ver.,Mido and Parasol,Hospital Playlist,,hospital-playlist__ohwhatashinynightdramaver
+2020,20,2020-05-10,133,바람이 부네요,이소라,3752834,The Wind is Blowing,Lee So Ra,Hospital Playlist,,hospital-playlist__thewindisblowing
+2020,21,2020-05-17,118,바람이 부네요,이소라,4133273,The Wind is Blowing,Lee So Ra,Hospital Playlist,,hospital-playlist__thewindisblowing
+2020,22,2020-05-24,108,바람이 부네요,이소라,4665766,The Wind is Blowing,Lee So Ra,Hospital Playlist,,hospital-playlist__thewindisblowing
+2020,23,2020-05-31,110,바람이 부네요,이소라,4321727,The Wind is Blowing,Lee So Ra,Hospital Playlist,,hospital-playlist__thewindisblowing
+2020,24,2020-06-07,166,바람이 부네요,이소라,3035649,The Wind is Blowing,Lee So Ra,Hospital Playlist,,hospital-playlist__thewindisblowing
+2020,22,2020-05-24,185,사노라면,우효 (OOHYO),2768622,While Living Life,Oo Hyo (우효),Hospital Playlist,,hospital-playlist__whilelivinglife
+2020,18,2020-04-26,96,내 눈물 모아,휘인 (Whee In),5348722,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,19,2020-05-03,25,내 눈물 모아,휘인 (Whee In),12564614,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,20,2020-05-10,30,내 눈물 모아,휘인 (Whee In),12084957,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,21,2020-05-17,23,내 눈물 모아,휘인 (Whee In),12824697,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,22,2020-05-24,18,내 눈물 모아,휘인 (Whee In),14669932,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,23,2020-05-31,19,내 눈물 모아,휘인 (Whee In),15377789,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,24,2020-06-07,25,내 눈물 모아,휘인 (Whee In),12699954,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,25,2020-06-14,32,내 눈물 모아,휘인 (Whee In),11019264,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,26,2020-06-21,38,내 눈물 모아,휘인 (Whee In),9631097,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,27,2020-06-28,44,내 눈물 모아,휘인 (Whee In),8880742,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,28,2020-07-05,50,내 눈물 모아,휘인 (Whee In),8329601,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,29,2020-07-12,58,내 눈물 모아,휘인 (Whee In),8033667,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,30,2020-07-19,61,내 눈물 모아,휘인 (Whee In),7677726,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,31,2020-07-26,64,내 눈물 모아,휘인 (Whee In),7359526,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,32,2020-08-02,76,내 눈물 모아,휘인 (Whee In),6639642,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,33,2020-08-09,79,내 눈물 모아,휘인 (Whee In),6487640,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,34,2020-08-16,84,내 눈물 모아,휘인 (Whee In),6050205,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,35,2020-08-23,90,내 눈물 모아,휘인 (Whee In),5278905,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,36,2020-08-30,94,내 눈물 모아,휘인 (Whee In),4888637,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,37,2020-09-06,97,내 눈물 모아,휘인 (Whee In),4703927,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,38,2020-09-13,97,내 눈물 모아,휘인 (Whee In),4795295,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,39,2020-09-20,99,내 눈물 모아,휘인 (Whee In),4671811,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,40,2020-09-27,113,내 눈물 모아,휘인 (Whee In),3646991,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,41,2020-10-04,136,내 눈물 모아,휘인 (Whee In),3172355,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,42,2020-10-11,151,내 눈물 모아,휘인 (Whee In),2929598,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,43,2020-10-18,171,내 눈물 모아,휘인 (Whee In),2696655,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,44,2020-10-25,168,내 눈물 모아,휘인 (Whee In),2503359,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,45,2020-11-01,192,내 눈물 모아,휘인 (Whee In),2295711,With My Tears,Whee In,Hospital Playlist,,hospital-playlist__withmytears
+2020,18,2020-04-26,114,넌 언제나,제이레빗 (J Rabbit),4703180,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,19,2020-05-03,118,넌 언제나,제이레빗 (J Rabbit),4377700,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,20,2020-05-10,107,넌 언제나,제이레빗 (J Rabbit),4608837,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,21,2020-05-17,88,넌 언제나,제이레빗 (J Rabbit),5455372,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,22,2020-05-24,69,넌 언제나,제이레빗 (J Rabbit),6858164,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,23,2020-05-31,64,넌 언제나,제이레빗 (J Rabbit),7010061,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,24,2020-06-07,96,넌 언제나,제이레빗 (J Rabbit),4900000,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,25,2020-06-14,133,넌 언제나,제이레빗 (J Rabbit),3537662,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2020,26,2020-06-21,171,넌 언제나,제이레빗 (J Rabbit),2860297,You Always,J Rabbit,Hospital Playlist,,hospital-playlist__youalways
+2021,32,2021-08-01,74,벌써 일년 (Drama Ver.),미도와 파라솔,6482730,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,33,2021-08-08,93,벌써 일년 (Drama Ver.),미도와 파라솔,5376721,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,34,2021-08-15,94,벌써 일년 (Drama Ver.),미도와 파라솔,5018935,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,35,2021-08-22,90,벌써 일년 (Drama Ver.),미도와 파라솔,5139166,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,36,2021-08-29,95,벌써 일년 (Drama Ver.),미도와 파라솔,4621638,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,37,2021-09-05,93,벌써 일년 (Drama Ver.),미도와 파라솔,4169190,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,38,2021-09-12,101,벌써 일년 (Drama Ver.),미도와 파라솔,4271007,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,39,2021-09-19,100,벌써 일년 (Drama Ver.),미도와 파라솔,3726500,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,40,2021-09-26,127,벌써 일년 (Drama Ver.),미도와 파라솔,3056240,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,41,2021-10-03,148,벌써 일년 (Drama Ver.),미도와 파라솔,2566652,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,42,2021-10-10,171,벌써 일년 (Drama Ver.),미도와 파라솔,2177053,Already One Year (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__alreadyoneyeardramaver
+2021,26,2021-06-20,109,가을 우체국 앞에서,김대명,4067171,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,27,2021-06-27,27,가을 우체국 앞에서,김대명,10529022,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,28,2021-07-04,35,가을 우체국 앞에서,김대명,9142399,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,29,2021-07-11,44,가을 우체국 앞에서,김대명,8488050,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,30,2021-07-18,46,가을 우체국 앞에서,김대명,8270959,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,32,2021-08-01,46,가을 우체국 앞에서,김대명,8314039,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,33,2021-08-08,47,가을 우체국 앞에서,김대명,8389213,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,34,2021-08-15,37,가을 우체국 앞에서,김대명,8773939,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,35,2021-08-22,34,가을 우체국 앞에서,김대명,9407472,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,36,2021-08-29,31,가을 우체국 앞에서,김대명,9385101,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,37,2021-09-05,32,가을 우체국 앞에서,김대명,9244975,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,38,2021-09-12,32,가을 우체국 앞에서,김대명,9893657,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,39,2021-09-19,31,가을 우체국 앞에서,김대명,9464022,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,40,2021-09-26,33,가을 우체국 앞에서,김대명,9070331,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,41,2021-10-03,37,가을 우체국 앞에서,김대명,8259969,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,42,2021-10-10,42,가을 우체국 앞에서,김대명,7565156,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,43,2021-10-17,50,가을 우체국 앞에서,김대명,7148946,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,44,2021-10-24,58,가을 우체국 앞에서,김대명,6612078,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,45,2021-10-31,51,가을 우체국 앞에서,김대명,7411339,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,46,2021-11-07,51,가을 우체국 앞에서,김대명,6908316,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,47,2021-11-14,60,가을 우체국 앞에서,김대명,6338838,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,49,2021-11-28,80,가을 우체국 앞에서,김대명,5339829,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,50,2021-12-05,91,가을 우체국 앞에서,김대명,4873997,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,51,2021-12-12,93,가을 우체국 앞에서,김대명,4334595,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,52,2021-12-19,109,가을 우체국 앞에서,김대명,3419874,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,1,2021-12-26,131,가을 우체국 앞에서,김대명,2635953,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,2,2022-01-02,136,가을 우체국 앞에서,김대명,2418311,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,3,2022-01-09,144,가을 우체국 앞에서,김대명,2223482,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,4,2022-01-16,158,가을 우체국 앞에서,김대명,2049374,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,5,2022-01-23,171,가을 우체국 앞에서,김대명,1938517,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,6,2022-01-30,191,가을 우체국 앞에서,김대명,1576743,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2022,7,2022-02-06,196,가을 우체국 앞에서,김대명,1681312,Autumn Outside The Post Office,Kim Dae Myung,Hospital Playlist 2,,hospital-playlist-2__autumnoutsidethepostoffice
+2021,38,2021-09-12,97,Butterfly,전미도,4924742,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,39,2021-09-19,32,Butterfly,전미도,8824749,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,40,2021-09-26,75,Butterfly,전미도,6042646,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,41,2021-10-03,100,Butterfly,전미도,3916616,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,42,2021-10-10,121,Butterfly,전미도,2960835,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,43,2021-10-17,159,Butterfly,전미도,2347819,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,44,2021-10-24,197,Butterfly,전미도,1941161,Butterfly,Jun Mi Do,Hospital Playlist 2,,hospital-playlist-2__butterfly
+2021,27,2021-06-27,112,나는 너 좋아,장범준,3850304,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,28,2021-07-04,36,나는 너 좋아,장범준,9072803,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,29,2021-07-11,46,나는 너 좋아,장범준,8243686,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,30,2021-07-18,52,나는 너 좋아,장범준,7921473,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,32,2021-08-01,63,나는 너 좋아,장범준,6917441,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,33,2021-08-08,66,나는 너 좋아,장범준,6870282,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,34,2021-08-15,72,나는 너 좋아,장범준,6421785,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,35,2021-08-22,73,나는 너 좋아,장범준,6176193,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,36,2021-08-29,88,나는 너 좋아,장범준,5367559,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,37,2021-09-05,95,나는 너 좋아,장범준,4096989,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,38,2021-09-12,109,나는 너 좋아,장범준,3800485,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,39,2021-09-19,122,나는 너 좋아,장범준,2980403,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,40,2021-09-26,153,나는 너 좋아,장범준,2561293,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,41,2021-10-03,172,나는 너 좋아,장범준,2192189,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,42,2021-10-10,195,나는 너 좋아,장범준,1907772,I Like You,Jang Beom June (장범준),Hospital Playlist 2,,hospital-playlist-2__ilikeyou
+2021,28,2021-07-04,140,누구보다 널 사랑해,TWICE,2694009,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,29,2021-07-11,105,누구보다 널 사랑해,TWICE,4245929,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,30,2021-07-18,121,누구보다 널 사랑해,TWICE,3165575,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,32,2021-08-01,158,누구보다 널 사랑해,TWICE,2269929,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,33,2021-08-08,174,누구보다 널 사랑해,TWICE,2105177,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,34,2021-08-15,184,누구보다 널 사랑해,TWICE,1982974,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,35,2021-08-22,188,누구보다 널 사랑해,TWICE,1955531,I Love You More Than Anyone,TWICE,Hospital Playlist 2,,hospital-playlist-2__iloveyoumorethananyone
+2021,33,2021-08-08,98,여전히 아름다운지,세븐틴,5106567,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,36,2021-08-29,32,여전히 아름다운지,세븐틴,9377477,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,37,2021-09-05,38,여전히 아름다운지,세븐틴,8296555,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,38,2021-09-12,45,여전히 아름다운지,세븐틴,7997954,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,39,2021-09-19,52,여전히 아름다운지,세븐틴,6654573,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,40,2021-09-26,76,여전히 아름다운지,세븐틴,5959070,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,41,2021-10-03,85,여전히 아름다운지,세븐틴,5221884,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,42,2021-10-10,93,여전히 아름다운지,세븐틴,4355870,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,43,2021-10-17,93,여전히 아름다운지,세븐틴,4643419,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,44,2021-10-24,60,여전히 아름다운지,세븐틴,6443183,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,45,2021-10-31,67,여전히 아름다운지,세븐틴,6051166,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,46,2021-11-07,86,여전히 아름다운지,세븐틴,5130027,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,47,2021-11-14,94,여전히 아름다운지,세븐틴,4487055,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,49,2021-11-28,144,여전히 아름다운지,세븐틴,2717798,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,50,2021-12-05,183,여전히 아름다운지,세븐틴,2246971,Is It Still Beautiful,SEVENTEEN,Hospital Playlist 2,,hospital-playlist-2__isitstillbeautiful
+2021,35,2021-08-22,120,It`s My Life,윤미래,3184923,It's My Life,Yoon Mi Rae,Hospital Playlist 2,,hospital-playlist-2__itsmylife
+2021,36,2021-08-29,94,It`s My Life,윤미래,4665927,It's My Life,Yoon Mi Rae,Hospital Playlist 2,,hospital-playlist-2__itsmylife
+2021,37,2021-09-05,115,It`s My Life,윤미래,3279302,It's My Life,Yoon Mi Rae,Hospital Playlist 2,,hospital-playlist-2__itsmylife
+2021,38,2021-09-12,118,It`s My Life,윤미래,3422905,It's My Life,Yoon Mi Rae,Hospital Playlist 2,,hospital-playlist-2__itsmylife
+2021,39,2021-09-19,142,It`s My Life,윤미래,2691228,It's My Life,Yoon Mi Rae,Hospital Playlist 2,,hospital-playlist-2__itsmylife
+2021,32,2021-08-01,49,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,8074939,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,33,2021-08-08,55,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,7670522,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,34,2021-08-15,47,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,7826992,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,35,2021-08-22,49,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,8028264,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,36,2021-08-29,49,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,7599105,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,37,2021-09-05,54,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,7161513,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,38,2021-09-12,51,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,7505251,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,39,2021-09-19,49,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,7046912,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,40,2021-09-26,63,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,6573001,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,41,2021-10-03,75,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,5775252,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,42,2021-10-10,86,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,5203636,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,43,2021-10-17,96,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,4509590,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,44,2021-10-24,123,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,3404223,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,45,2021-10-31,138,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,2943856,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,46,2021-11-07,148,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,2509560,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,47,2021-11-14,166,이젠 잊기로 해요 (Drama Ver.),미도와 파라솔,2242580,Let's Forget It (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__letsforgetitdramaver
+2021,25,2021-06-13,72,비와 당신,이무진,6321329,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,26,2021-06-20,11,비와 당신,이무진,18509011,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,27,2021-06-27,15,비와 당신,이무진,17340646,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,28,2021-07-04,14,비와 당신,이무진,17176865,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,29,2021-07-11,14,비와 당신,이무진,16233114,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,30,2021-07-18,15,비와 당신,이무진,15716642,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,32,2021-08-01,16,비와 당신,이무진,14303036,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,33,2021-08-08,15,비와 당신,이무진,14431045,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,34,2021-08-15,16,비와 당신,이무진,14353440,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,35,2021-08-22,16,비와 당신,이무진,15067801,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,36,2021-08-29,16,비와 당신,이무진,14363311,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,37,2021-09-05,17,비와 당신,이무진,13563950,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,38,2021-09-12,19,비와 당신,이무진,13132316,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,39,2021-09-19,21,비와 당신,이무진,11614415,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,40,2021-09-26,22,비와 당신,이무진,11089380,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,41,2021-10-03,24,비와 당신,이무진,10452090,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,42,2021-10-10,27,비와 당신,이무진,9700760,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,43,2021-10-17,33,비와 당신,이무진,8876451,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,44,2021-10-24,36,비와 당신,이무진,8350683,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,45,2021-10-31,40,비와 당신,이무진,8034310,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,46,2021-11-07,41,비와 당신,이무진,7587078,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,47,2021-11-14,48,비와 당신,이무진,6999290,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,49,2021-11-28,61,비와 당신,이무진,6131597,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,50,2021-12-05,71,비와 당신,이무진,5811893,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,51,2021-12-12,70,비와 당신,이무진,5438660,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,52,2021-12-19,78,비와 당신,이무진,4957239,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,1,2021-12-26,83,비와 당신,이무진,4884160,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,2,2022-01-02,82,비와 당신,이무진,4906799,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,3,2022-01-09,84,비와 당신,이무진,4792177,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,4,2022-01-16,87,비와 당신,이무진,4637918,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,5,2022-01-23,88,비와 당신,이무진,4495063,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,6,2022-01-30,94,비와 당신,이무진,3647132,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,7,2022-02-06,104,비와 당신,이무진,3428352,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,8,2022-02-13,124,비와 당신,이무진,2858651,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,9,2022-02-20,129,비와 당신,이무진,2626759,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,10,2022-02-27,134,비와 당신,이무진,2423396,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,11,2022-03-06,141,비와 당신,이무진,2307063,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,12,2022-03-13,139,비와 당신,이무진,2450098,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,13,2022-03-20,150,비와 당신,이무진,2244901,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,14,2022-03-27,172,비와 당신,이무진,2159175,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,15,2022-04-03,177,비와 당신,이무진,2075061,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,16,2022-04-10,176,비와 당신,이무진,2077915,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,17,2022-04-17,178,비와 당신,이무진,2015685,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2022,18,2022-04-24,182,비와 당신,이무진,2029589,Rain and You,Lee Moo Jin (이무진),Hospital Playlist 2,,hospital-playlist-2__rainandyou
+2021,34,2021-08-15,99,회상,정경호,4070044,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,35,2021-08-22,36,회상,정경호,9016495,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,36,2021-08-29,59,회상,정경호,7103741,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,37,2021-09-05,68,회상,정경호,6390431,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,38,2021-09-12,76,회상,정경호,6418034,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,39,2021-09-19,91,회상,정경호,4429830,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,40,2021-09-26,108,회상,정경호,3515460,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,41,2021-10-03,139,회상,정경호,2802615,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,42,2021-10-10,157,회상,정경호,2316448,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,43,2021-10-17,183,회상,정경호,2051239,Reminiscence,Jung Kyung Ho,Hospital Playlist 2,,hospital-playlist-2__reminiscence
+2021,37,2021-09-05,160,하늘을 달리다,HYNN(박혜원),2398823,Running in the Sky,HYNN,Hospital Playlist 2,,hospital-playlist-2__runninginthesky
+2021,38,2021-09-12,94,하늘을 달리다,HYNN(박혜원),5127681,Running in the Sky,HYNN,Hospital Playlist 2,,hospital-playlist-2__runninginthesky
+2021,39,2021-09-19,99,하늘을 달리다,HYNN(박혜원),3743260,Running in the Sky,HYNN,Hospital Playlist 2,,hospital-playlist-2__runninginthesky
+2021,40,2021-09-26,159,하늘을 달리다,HYNN(박혜원),2441513,Running in the Sky,HYNN,Hospital Playlist 2,,hospital-playlist-2__runninginthesky
+2021,38,2021-09-12,114,언젠가는,미도와 파라솔,3628243,Someday,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__someday
+2021,39,2021-09-19,85,언젠가는,미도와 파라솔,5146944,Someday,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__someday
+2021,40,2021-09-26,120,언젠가는,미도와 파라솔,3131245,Someday,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__someday
+2021,41,2021-10-03,157,언젠가는,미도와 파라솔,2348254,Someday,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__someday
+2021,42,2021-10-10,193,언젠가는,미도와 파라솔,1922810,Someday,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__someday
+2021,30,2021-07-18,109,슈퍼스타,미도와 파라솔,3892804,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,32,2021-08-01,33,슈퍼스타,미도와 파라솔,9241077,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,33,2021-08-08,40,슈퍼스타,미도와 파라솔,8736835,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,34,2021-08-15,43,슈퍼스타,미도와 파라솔,8315730,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,35,2021-08-22,47,슈퍼스타,미도와 파라솔,8044885,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,36,2021-08-29,55,슈퍼스타,미도와 파라솔,7280748,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,37,2021-09-05,65,슈퍼스타,미도와 파라솔,6648125,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,38,2021-09-12,68,슈퍼스타,미도와 파라솔,6739961,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,39,2021-09-19,70,슈퍼스타,미도와 파라솔,5998100,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,40,2021-09-26,94,슈퍼스타,미도와 파라솔,4431467,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,41,2021-10-03,107,슈퍼스타,미도와 파라솔,3629355,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,42,2021-10-10,120,슈퍼스타,미도와 파라솔,2999706,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,43,2021-10-17,148,슈퍼스타,미도와 파라솔,2529058,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,44,2021-10-24,172,슈퍼스타,미도와 파라솔,2219677,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,45,2021-10-31,199,슈퍼스타,미도와 파라솔,1984862,Superstar,Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__superstar
+2021,32,2021-08-01,128,너에게,유연석,2896017,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,33,2021-08-08,73,너에게,유연석,6583877,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,34,2021-08-15,86,너에게,유연석,5617098,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,35,2021-08-22,91,너에게,유연석,5072834,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,36,2021-08-29,106,너에게,유연석,3832008,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,37,2021-09-05,120,너에게,유연석,3179323,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,38,2021-09-12,127,너에게,유연석,3137102,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,39,2021-09-19,140,너에게,유연석,2695270,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,40,2021-09-26,190,너에게,유연석,2115512,To You,Yoo Yun Suk,Hospital Playlist 2,,hospital-playlist-2__toyou
+2021,37,2021-09-05,136,넌 내게 반했어 (Drama Ver.),미도와 파라솔,2723417,You Have a Crush On Me (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__youhaveacrushonmedramaver
+2021,38,2021-09-12,152,넌 내게 반했어 (Drama Ver.),미도와 파라솔,2644476,You Have a Crush On Me (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__youhaveacrushonmedramaver
+2021,39,2021-09-19,167,넌 내게 반했어 (Drama Ver.),미도와 파라솔,2247360,You Have a Crush On Me (Drama Ver.),Mido and Parasol,Hospital Playlist 2,,hospital-playlist-2__youhaveacrushonmedramaver
+2019,1,2018-12-30,197,Someone Like You,Adele,3263489,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,2,2019-01-06,191,Someone Like You,Adele,3368878,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,3,2019-01-13,196,Someone Like You,Adele,3273332,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,6,2019-02-03,196,Someone Like You,Adele,3026516,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,7,2019-02-10,192,Someone Like You,Adele,3208235,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,8,2019-02-17,174,Someone Like You,Adele,3579027,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,9,2019-02-24,169,Someone Like You,Adele,3529276,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,10,2019-03-03,180,Someone Like You,Adele,3326076,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2019,11,2019-03-10,191,Someone Like You,Adele,3050707,Someone Like You,EXO-CBX,Live,,live__someonelikeyou
+2021,49,2021-11-28,153,기다리다,윤하,2574930,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2021,50,2021-12-05,147,기다리다,윤하,2685844,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2021,51,2021-12-12,122,기다리다,윤하,3069853,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2021,52,2021-12-19,152,기다리다,윤하,2530410,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,1,2021-12-26,146,기다리다,윤하,2330041,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,2,2022-01-02,152,기다리다,윤하,2136837,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,3,2022-01-09,148,기다리다,윤하,2150711,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,4,2022-01-16,122,기다리다,윤하,2818936,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,5,2022-01-23,140,기다리다,윤하,2454984,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,6,2022-01-30,149,기다리다,윤하,1948218,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,7,2022-02-06,165,기다리다,윤하,1979782,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2022,8,2022-02-13,193,기다리다,윤하,1789040,Don't Go,Nautilus (노틸러스),Love (ft. Marriage and Divorce) 2,,love-ft-marriage-and-divorce-2__dontgo
+2023,1,2023-01-01,90,Madness,문빈&산하,3755096,Sadness,"J.Season (제이시즌), Jo Nam Wook (조남욱)",Love (ft. Marriage and Divorce) 3,,love-ft-marriage-and-divorce-3__sadness
+2020,16,2020-04-12,76,Memories,Maroon 5,6494549,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,17,2020-04-19,67,Memories,Maroon 5,6803703,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,18,2020-04-26,43,Memories,Maroon 5,9409386,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,19,2020-05-03,40,Memories,Maroon 5,9945129,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,20,2020-05-10,34,Memories,Maroon 5,11507376,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,21,2020-05-17,25,Memories,Maroon 5,12636837,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,22,2020-05-24,22,Memories,Maroon 5,12896217,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,23,2020-05-31,22,Memories,Maroon 5,14000686,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,24,2020-06-07,16,Memories,Maroon 5,15517043,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,25,2020-06-14,12,Memories,Maroon 5,16657084,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,26,2020-06-21,11,Memories,Maroon 5,16462067,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,27,2020-06-28,13,Memories,Maroon 5,16696877,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,28,2020-07-05,15,Memories,Maroon 5,16752261,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,29,2020-07-12,14,Memories,Maroon 5,16919622,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,30,2020-07-19,14,Memories,Maroon 5,17199388,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,31,2020-07-26,15,Memories,Maroon 5,16544920,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,32,2020-08-02,20,Memories,Maroon 5,15233626,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,33,2020-08-09,20,Memories,Maroon 5,15155313,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,34,2020-08-16,23,Memories,Maroon 5,14498179,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,35,2020-08-23,24,Memories,Maroon 5,13183289,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,36,2020-08-30,22,Memories,Maroon 5,12642691,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,37,2020-09-06,21,Memories,Maroon 5,12533326,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,38,2020-09-13,21,Memories,Maroon 5,13212401,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,39,2020-09-20,23,Memories,Maroon 5,13038559,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,40,2020-09-27,21,Memories,Maroon 5,12055066,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,41,2020-10-04,19,Memories,Maroon 5,12408900,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,42,2020-10-11,25,Memories,Maroon 5,12392033,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,43,2020-10-18,28,Memories,Maroon 5,12083544,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,44,2020-10-25,30,Memories,Maroon 5,11507257,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,45,2020-11-01,31,Memories,Maroon 5,10995601,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,46,2020-11-08,31,Memories,Maroon 5,10852355,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,47,2020-11-15,37,Memories,Maroon 5,10274725,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,48,2020-11-22,42,Memories,Maroon 5,9435799,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,49,2020-11-29,41,Memories,Maroon 5,8954209,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,50,2020-12-06,44,Memories,Maroon 5,8518829,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,51,2020-12-13,47,Memories,Maroon 5,7749263,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2020,52,2020-12-20,52,Memories,Maroon 5,7367291,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,1,2020-12-27,47,Memories,Maroon 5,7230435,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,2,2021-01-03,44,Memories,Maroon 5,6950261,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,3,2021-01-10,43,Memories,Maroon 5,7195321,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,4,2021-01-17,42,Memories,Maroon 5,7237999,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,5,2021-01-24,44,Memories,Maroon 5,7245169,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,6,2021-01-31,45,Memories,Maroon 5,7308246,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,7,2021-02-07,46,Memories,Maroon 5,7022796,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,8,2021-02-14,43,Memories,Maroon 5,7520370,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,9,2021-02-21,45,Memories,Maroon 5,7646100,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,10,2021-02-28,48,Memories,Maroon 5,7163726,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,11,2021-03-07,50,Memories,Maroon 5,7358591,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,12,2021-03-14,54,Memories,Maroon 5,7424494,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,13,2021-03-21,63,Memories,Maroon 5,7321137,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,14,2021-03-28,64,Memories,Maroon 5,7166189,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,15,2021-04-04,62,Memories,Maroon 5,7406853,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2021,16,2021-04-11,60,Memories,Maroon 5,7271307,Memorist,Headliner (헤드라이너),Memorist,,memorist__memorist
+2022,46,2022-11-06,137,구해줘,허각,2569190,I Need The Light,ENHYPEN (엔하이픈),Mimicus,,mimicus__ineedthelight
+2026,35,2026-08-23,124,Stay,"The Kid LAROI, Justin Bieber",2148317,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,36,2026-08-30,127,Stay,"The Kid LAROI, Justin Bieber",2166969,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,37,2026-09-06,138,Stay,"The Kid LAROI, Justin Bieber",2209173,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,38,2026-09-13,127,Stay,"The Kid LAROI, Justin Bieber",2211624,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,39,2026-09-20,125,Stay,"The Kid LAROI, Justin Bieber",2112102,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,40,2026-09-27,130,Stay,"The Kid LAROI, Justin Bieber",2041066,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,41,2026-10-04,124,Stay,"The Kid LAROI, Justin Bieber",2024105,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,42,2026-10-11,139,Stay,"The Kid LAROI, Justin Bieber",2009292,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,43,2026-10-18,135,Stay,"The Kid LAROI, Justin Bieber",1976167,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,44,2026-10-25,129,Stay,"The Kid LAROI, Justin Bieber",2017108,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,45,2026-11-01,138,Stay,"The Kid LAROI, Justin Bieber",1896890,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,46,2026-11-08,144,Stay,"The Kid LAROI, Justin Bieber",1812940,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2026,47,2026-11-15,151,Stay,"The Kid LAROI, Justin Bieber",1752099,Stay,Meego,"My Bias, My Boss",,my-bias-my-boss__stay
+2025,39,2025-09-21,180,Chains,Love Is,1740443,Chain,Han Dong Joon (한동준),My Troublesome Star,,my-troublesome-star__chain
+2024,52,2024-12-22,194,꽃 길,BIGBANG (빅뱅),1562510,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,1,2024-12-29,140,꽃 길,BIGBANG (빅뱅),1883086,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,2,2025-01-05,120,꽃 길,BIGBANG (빅뱅),2143053,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,3,2025-01-12,111,꽃 길,BIGBANG (빅뱅),2421515,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,4,2025-01-19,105,꽃 길,BIGBANG (빅뱅),2445624,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,5,2025-01-26,106,꽃 길,BIGBANG (빅뱅),2220141,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,6,2025-02-02,117,꽃 길,BIGBANG (빅뱅),2272009,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,7,2025-02-09,119,꽃 길,BIGBANG (빅뱅),2242826,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,8,2025-02-16,121,꽃 길,BIGBANG (빅뱅),2223522,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,9,2025-02-23,131,꽃 길,BIGBANG (빅뱅),2175473,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,10,2025-03-02,137,꽃 길,BIGBANG (빅뱅),2013492,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,11,2025-03-09,142,꽃 길,BIGBANG (빅뱅),2090147,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,12,2025-03-16,139,꽃 길,BIGBANG (빅뱅),2072528,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,13,2025-03-23,141,꽃 길,BIGBANG (빅뱅),2044277,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,14,2025-03-30,141,꽃 길,BIGBANG (빅뱅),2069378,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,15,2025-04-06,153,꽃 길,BIGBANG (빅뱅),2039115,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,16,2025-04-13,167,꽃 길,BIGBANG (빅뱅),1898591,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,17,2025-04-20,179,꽃 길,BIGBANG (빅뱅),1843146,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,18,2025-04-27,192,꽃 길,BIGBANG (빅뱅),1678820,Flower Way,Kyung Ha Na,Namib,,namib__flowerway
+2025,47,2025-11-16,148,OST ( Feat.CHANMINA ),ASH ISLAND,1810852,Lost,Jung Hee Jung,Namib,,namib__lost
+2025,48,2025-11-23,170,OST ( Feat.CHANMINA ),ASH ISLAND,1641235,Lost,Jung Hee Jung,Namib,,namib__lost
+2025,49,2025-11-30,166,OST ( Feat.CHANMINA ),ASH ISLAND,1678852,Lost,Jung Hee Jung,Namib,,namib__lost
+2025,50,2025-12-07,167,OST ( Feat.CHANMINA ),ASH ISLAND,1689370,Lost,Jung Hee Jung,Namib,,namib__lost
+2025,51,2025-12-14,186,OST ( Feat.CHANMINA ),ASH ISLAND,1555911,Lost,Jung Hee Jung,Namib,,namib__lost
+2024,45,2024-11-03,178,FALLIN`,헤이즈 (Heize),1761563,Falling,The Stray (스트레이),Romance in the House,,romance-in-the-house__falling
+2022,13,2022-03-20,22,DAYDREAM,하이라이트(Highlight),9514508,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,14,2022-03-27,49,DAYDREAM,하이라이트(Highlight),6590282,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,15,2022-04-03,67,DAYDREAM,하이라이트(Highlight),6186236,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,16,2022-04-10,76,DAYDREAM,하이라이트(Highlight),5892144,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,17,2022-04-17,88,DAYDREAM,하이라이트(Highlight),5247680,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,18,2022-04-24,98,DAYDREAM,하이라이트(Highlight),4327851,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,19,2022-05-01,135,DAYDREAM,하이라이트(Highlight),2865618,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,20,2022-05-08,156,DAYDREAM,하이라이트(Highlight),2287625,Daydream,Jang Na Ra,Sell Your Haunted House,,sell-your-haunted-house__daydream
+2022,8,2022-02-13,135,Starlight,태일 (TAEIL),2675004,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,9,2022-02-20,137,Starlight,태일 (TAEIL),2451076,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,10,2022-02-27,113,Starlight,태일 (TAEIL),2970481,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,11,2022-03-06,76,Starlight,태일 (TAEIL),4918949,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,12,2022-03-13,63,Starlight,태일 (TAEIL),5874920,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,13,2022-03-20,31,Starlight,태일 (TAEIL),8019393,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,14,2022-03-27,30,Starlight,태일 (TAEIL),8544980,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,15,2022-04-03,34,Starlight,태일 (TAEIL),8547718,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,16,2022-04-10,41,Starlight,태일 (TAEIL),7666463,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,17,2022-04-17,56,Starlight,태일 (TAEIL),6958063,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,18,2022-04-24,71,Starlight,태일 (TAEIL),6205019,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,19,2022-05-01,89,Starlight,태일 (TAEIL),5778594,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,20,2022-05-08,90,Starlight,태일 (TAEIL),5374852,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,21,2022-05-15,90,Starlight,태일 (TAEIL),5085168,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,22,2022-05-22,93,Starlight,태일 (TAEIL),4554196,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2022,23,2022-05-29,116,Starlight,태일 (TAEIL),3284317,Starlight,Romin (로민) of E'LAST,So I Married an Anti-Fan,,so-i-married-an-anti-fan__starlight
+2021,22,2021-05-23,48,봄날,방탄소년단,8374727,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,23,2021-05-30,47,봄날,방탄소년단,8219924,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,24,2021-06-06,50,봄날,방탄소년단,8051893,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,25,2021-06-13,54,봄날,방탄소년단,7924299,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,26,2021-06-20,53,봄날,방탄소년단,7964253,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,27,2021-06-27,60,봄날,방탄소년단,7273579,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,28,2021-07-04,64,봄날,방탄소년단,7215266,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,29,2021-07-11,55,봄날,방탄소년단,7816688,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,30,2021-07-18,57,봄날,방탄소년단,7509780,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,32,2021-08-01,64,봄날,방탄소년단,6816735,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,33,2021-08-08,65,봄날,방탄소년단,7001466,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,34,2021-08-15,63,봄날,방탄소년단,6777010,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,35,2021-08-22,67,봄날,방탄소년단,6676075,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,36,2021-08-29,67,봄날,방탄소년단,6723859,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,37,2021-09-05,66,봄날,방탄소년단,6633849,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,38,2021-09-12,75,봄날,방탄소년단,6447925,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,39,2021-09-19,74,봄날,방탄소년단,5720304,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,40,2021-09-26,68,봄날,방탄소년단,6376124,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,41,2021-10-03,69,봄날,방탄소년단,6244764,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,42,2021-10-10,68,봄날,방탄소년단,6027204,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,43,2021-10-17,71,봄날,방탄소년단,5876340,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,44,2021-10-24,72,봄날,방탄소년단,5721891,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,45,2021-10-31,77,봄날,방탄소년단,5684261,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,46,2021-11-07,76,봄날,방탄소년단,5597172,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,47,2021-11-14,78,봄날,방탄소년단,5493041,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,49,2021-11-28,85,봄날,방탄소년단,5013679,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,50,2021-12-05,92,봄날,방탄소년단,4871633,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,51,2021-12-12,88,봄날,방탄소년단,4549437,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2021,52,2021-12-19,89,봄날,방탄소년단,4300541,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,1,2021-12-26,93,봄날,방탄소년단,4416222,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,2,2022-01-02,90,봄날,방탄소년단,4564116,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,3,2022-01-09,87,봄날,방탄소년단,4565577,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,4,2022-01-16,89,봄날,방탄소년단,4555989,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,5,2022-01-23,84,봄날,방탄소년단,4560183,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,6,2022-01-30,87,봄날,방탄소년단,3908762,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,7,2022-02-06,84,봄날,방탄소년단,4484746,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,8,2022-02-13,89,봄날,방탄소년단,4542301,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,9,2022-02-20,86,봄날,방탄소년단,4587816,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,10,2022-02-27,81,봄날,방탄소년단,4691555,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,11,2022-03-06,73,봄날,방탄소년단,4964398,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,12,2022-03-13,77,봄날,방탄소년단,5149345,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,13,2022-03-20,74,봄날,방탄소년단,5236239,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,14,2022-03-27,72,봄날,방탄소년단,5581944,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,15,2022-04-03,63,봄날,방탄소년단,6247053,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,16,2022-04-10,63,봄날,방탄소년단,6349066,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,17,2022-04-17,71,봄날,방탄소년단,6067255,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,18,2022-04-24,77,봄날,방탄소년단,5858569,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,19,2022-05-01,90,봄날,방탄소년단,5723198,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,20,2022-05-08,86,봄날,방탄소년단,5566522,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,21,2022-05-15,85,봄날,방탄소년단,5407388,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2022,22,2022-05-22,84,봄날,방탄소년단,5231298,The Spring Days,Kim On Yoo (김온유),So I Married an Anti-Fan,,so-i-married-an-anti-fan__thespringdays
+2025,50,2025-12-07,144,YOU AND I,ALLDAY PROJECT,1932061,You and I,Hi-Fi Un!corn,Spring of Youth,,spring-of-youth__youandi
+2020,30,2020-07-19,112,Dreaming,규현 (KYUHYUN),4027841,Dreaming,Yoon Seo Bin (윤서빈),Summer Guys,,summer-guys__dreaming
+2020,31,2020-07-26,170,Dreaming,규현 (KYUHYUN),2492702,Dreaming,Yoon Seo Bin (윤서빈),Summer Guys,,summer-guys__dreaming
+2022,53,2022-12-25,159,"LOVE (Feat. Paul Blanco, ASH ISLAND)",NSW yoon,2321013,Lover,SeolA (설아) of Cosmic Girls,Summer Strike,,summer-strike__lover
+2023,39,2023-09-24,103,OVER,이세계 아이돌,3110355,Lover,SeolA (설아) of Cosmic Girls,Summer Strike,,summer-strike__lover
+2021,37,2021-09-05,96,산책,백예린,4039959,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,38,2021-09-12,26,산책,백예린,11578236,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,39,2021-09-19,44,산책,백예린,7183702,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,40,2021-09-26,59,산책,백예린,6825335,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,41,2021-10-03,73,산책,백예린,5943398,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,42,2021-10-10,87,산책,백예린,5144614,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,43,2021-10-17,102,산책,백예린,4084110,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,44,2021-10-24,125,산책,백예린,3296125,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,45,2021-10-31,144,산책,백예린,2816120,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,46,2021-11-07,154,산책,백예린,2433052,A Walk,Pyo Ye Jin,Taxi Driver,,taxi-driver__awalk
+2021,24,2021-06-06,126,Runaway,EXO,3230110,Run Away,Simon Dominic (사이먼 도미닉),Taxi Driver,,taxi-driver__runaway
+2023,18,2023-04-30,117,Heaven,비투비 (BTOB),3409689,Haven,"Car, the garden",Taxi Driver 2,,taxi-driver-2__haven
+2023,20,2023-05-14,109,Heaven,HYNN(박혜원),3549964,Haven,"Car, the garden",Taxi Driver 2,,taxi-driver-2__haven
+2023,21,2023-05-21,159,Heaven,HYNN(박혜원),2487524,Haven,"Car, the garden",Taxi Driver 2,,taxi-driver-2__haven
+2023,22,2023-05-28,158,Heaven,HYNN(박혜원),2390245,Haven,"Car, the garden",Taxi Driver 2,,taxi-driver-2__haven
+2023,23,2023-06-04,183,Heaven,HYNN(박혜원),2161397,Haven,"Car, the garden",Taxi Driver 2,,taxi-driver-2__haven
+2020,15,2020-04-05,48,Remember,위너(WINNER),8520100,Remember,Kim Han Gyul (김한결),Tell Me What You Saw,,tell-me-what-you-saw__remember
+2020,16,2020-04-12,42,Remember,위너(WINNER),9111354,Remember,Kim Han Gyul (김한결),Tell Me What You Saw,,tell-me-what-you-saw__remember
+2020,17,2020-04-19,74,Remember,위너(WINNER),6500471,Remember,Kim Han Gyul (김한결),Tell Me What You Saw,,tell-me-what-you-saw__remember
+2020,18,2020-04-26,106,Remember,위너(WINNER),4857352,Remember,Kim Han Gyul (김한결),Tell Me What You Saw,,tell-me-what-you-saw__remember
+2020,19,2020-05-03,162,Remember,위너(WINNER),3032162,Remember,Kim Han Gyul (김한결),Tell Me What You Saw,,tell-me-what-you-saw__remember
+2023,43,2023-10-22,187,I Love You,포지션,1843916,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2023,46,2023-11-12,190,I Love You,포지션,1804607,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2023,47,2023-11-19,173,I Love You,포지션,1815082,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2023,48,2023-11-26,196,I Love You,포지션,1728672,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,1,2023-12-31,177,I Love You,포지션,1604900,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,7,2024-02-11,67,I Love You,안세하,4386782,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,8,2024-02-18,76,I Love You,안세하,4131071,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,9,2024-02-25,95,I Love You,안세하,3608841,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,10,2024-03-03,99,I Love You,안세하,3106247,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,11,2024-03-10,111,I Love You,안세하,2625590,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,12,2024-03-17,140,I Love You,안세하,2260830,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,13,2024-03-24,154,I Love You,안세하,2038302,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2024,14,2024-03-31,195,I Love You,안세하,1890264,I Love You,"Ha Geun Young, Very Berry",The Good Bad Mother,,the-good-bad-mother__iloveyou
+2023,48,2023-11-26,107,악몽 (Nightmare),태연 (TAEYEON),2759484,Nightmare,Evil Boys,The Heavenly Idol,,the-heavenly-idol__nightmare
+2019,4,2019-01-20,173,With you,양요섭,3737103,With You,Kim Joon Suk (김준석),Top Star U-back,,top-star-u-back__withyou
+2019,49,2019-12-01,95,With You,크러쉬 (CRUSH),6267512,With You,Kim Joon Suk (김준석),Top Star U-back,,top-star-u-back__withyou
+2019,50,2019-12-08,95,With You,크러쉬 (CRUSH),6091305,With You,Kim Joon Suk (김준석),Top Star U-back,,top-star-u-back__withyou
+2019,51,2019-12-15,160,With You,크러쉬 (CRUSH),3123498,With You,Kim Joon Suk (김준석),Top Star U-back,,top-star-u-back__withyou
+2023,46,2023-11-12,7,You & Me,제니 (JENNIE),11235395,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2023,47,2023-11-19,5,You & Me,제니 (JENNIE),10739724,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2023,48,2023-11-26,7,You & Me,제니 (JENNIE),9747912,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2023,49,2023-12-03,9,You & Me,제니 (JENNIE),9186186,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2023,50,2023-12-10,11,You & Me,제니 (JENNIE),8218907,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2023,51,2023-12-17,16,You & Me,제니 (JENNIE),7624312,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2023,52,2023-12-24,17,You & Me,제니 (JENNIE),7525156,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,1,2023-12-31,16,You & Me,제니 (JENNIE),7579707,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,2,2024-01-07,15,You & Me,제니 (JENNIE),7768838,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,3,2024-01-14,16,You & Me,제니 (JENNIE),7379423,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,4,2024-01-21,17,You & Me,제니 (JENNIE),6940690,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,5,2024-01-28,20,You & Me,제니 (JENNIE),6978445,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,6,2024-02-04,23,You & Me,제니 (JENNIE),6703886,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,7,2024-02-11,29,You & Me,제니 (JENNIE),6468588,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,8,2024-02-18,35,You & Me,제니 (JENNIE),6112216,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,9,2024-02-25,38,You & Me,제니 (JENNIE),6064219,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,10,2024-03-03,37,You & Me,제니 (JENNIE),5971973,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,11,2024-03-10,38,You & Me,제니 (JENNIE),5923792,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,12,2024-03-17,45,You & Me,제니 (JENNIE),5622483,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,13,2024-03-24,46,You & Me,제니 (JENNIE),5363469,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,14,2024-03-31,50,You & Me,제니 (JENNIE),5307817,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,15,2024-04-07,54,You & Me,제니 (JENNIE),5022082,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,16,2024-04-14,55,You & Me,제니 (JENNIE),4887464,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,17,2024-04-21,60,You & Me,제니 (JENNIE),4820898,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,18,2024-04-28,67,You & Me,제니 (JENNIE),4716093,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,19,2024-05-05,73,You & Me,제니 (JENNIE),4403191,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,20,2024-05-12,74,You & Me,제니 (JENNIE),4353063,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,21,2024-05-19,77,You & Me,제니 (JENNIE),4328844,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,22,2024-05-26,80,You & Me,제니 (JENNIE),4156590,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,23,2024-06-02,82,You & Me,제니 (JENNIE),4043259,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,24,2024-06-09,79,You & Me,제니 (JENNIE),4036557,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,25,2024-06-16,92,You & Me,제니 (JENNIE),3726851,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,26,2024-06-23,102,You & Me,제니 (JENNIE),3167188,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,27,2024-06-30,114,You & Me,제니 (JENNIE),2604492,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,28,2024-07-07,119,You & Me,제니 (JENNIE),2405483,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,29,2024-07-14,133,You & Me,제니 (JENNIE),2221924,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,30,2024-07-21,129,You & Me,제니 (JENNIE),2148149,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,31,2024-07-28,123,You & Me,제니 (JENNIE),2097672,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,32,2024-08-04,127,You & Me,제니 (JENNIE),2055024,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,33,2024-08-11,132,You & Me,제니 (JENNIE),1975824,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,34,2024-08-18,140,You & Me,제니 (JENNIE),1946552,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,35,2024-08-25,151,You & Me,제니 (JENNIE),1912204,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,36,2024-09-01,185,You & Me,제니 (JENNIE),1782702,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,37,2024-09-08,192,You & Me,제니 (JENNIE),1712608,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,42,2024-10-13,177,You & Me,제니 (JENNIE),1810290,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2024,43,2024-10-20,195,You & Me,제니 (JENNIE),1702906,You & Me,wYte (와잇),Twinkling Watermelon,,twinkling-watermelon__youme
+2021,26,2021-06-20,199,정말 사랑했을까,브라운 아이드 소울 (Brown Eyed Soul),1961753,Was It a Real Love,"Maktub, Lee Ra Ohn (이라온)",Was It Love?,,was-it-love__wasitareallove
+2021,27,2021-06-27,161,정말 사랑했을까,브라운 아이드 소울 (Brown Eyed Soul),2233089,Was It a Real Love,"Maktub, Lee Ra Ohn (이라온)",Was It Love?,,was-it-love__wasitareallove
