@@ -1,0 +1,31 @@
+sample_id,emotion_you,valence_you,music_focus_you,links_music_to_story_you,theme,emotion_me,valence_me,music_focus_me,links_music_to_story_me
+3,critical,negative,main,yes,Actors' real singing voices and singing as plot,neutral,neutral,none,no
+12,moved,positive,main,yes,Actors' real singing voices and singing as plot,moved,positive,main,yes
+23,critical,negative,passing,no,Actors' real singing voices and singing as plot,critical,negative,passing,no
+25,neutral,neutral,passing,yes,Actors' real singing voices and singing as plot,neutral,neutral,passing,no
+47,curious,neutral,main,no,Asking what song is playing,curious,neutral,main,no
+64,curious,neutral,main,yes,"Classical music, instruments, and realistic musicianship",curious,neutral,passing,no
+66,neutral,neutral,main,yes,"Classical music, instruments, and realistic musicianship",admiring,positive,passing,no
+75,neutral,neutral,main,yes,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+79,curious,neutral,main,yes,"Classical music, instruments, and realistic musicianship",curious,neutral,main,yes
+83,admiring,positive,main,yes,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+85,curious,neutral,main,yes,"Classical music, instruments, and realistic musicianship",curious,neutral,main,yes
+86,neutral,neutral,main,yes,"Classical music, instruments, and realistic musicianship",neutral,neutral,main,no
+95,amused,positive,main,yes,Fictional bands: wanting real songs and concerts,admiring,positive,main,no
+96,admiring,positive,main,yes,Fictional bands: wanting real songs and concerts,critical,negative,passing,no
+97,excited,positive,main,no,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+99,excited,positive,,no,Fictional bands: wanting real songs and concerts,excited,positive,none,no
+100,excited,positive,main,yes,Fictional bands: wanting real songs and concerts,excited,positive,passing,no
+102,curious,neutral,main,yes,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+109,curious,neutral,main,yes,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+115,excited,positive,main,yes,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+117,curious,neutral,main,yes,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+134,amused,positive,main,yes,"Loving a specific song: catchy, stuck in my head",amused,positive,passing,no
+151,admiring,positive,,no,Music praised as one part of a drama's overall appeal,admiring,positive,none,no
+156,excited,positive,main,yes,Music praised as one part of a drama's overall appeal,excited,positive,main,yes
+161,critical,negative,main,yes,Music praised as one part of a drama's overall appeal,admiring,positive,main,no
+163,critical,negative,main,yes,Music praised as one part of a drama's overall appeal,critical,negative,none,no
+169,critical,negative,passing,,Music praised as one part of a drama's overall appeal,critical,negative,passing,yes
+170,moved,positive,main,yes,Music praised as one part of a drama's overall appeal,excited,positive,main,no
+189,admiring,positive,main,yes,OST praise and where to listen,excited,positive,main,yes
+194,moved,positive,main,no,OST praise and where to listen,excited,positive,main,no

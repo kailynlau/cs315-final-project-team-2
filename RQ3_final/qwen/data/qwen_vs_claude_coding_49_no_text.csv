@@ -1,0 +1,50 @@
+doc_id,bertopic_theme,claude_emotion,claude_music_focus,claude_links_music_to_story,qwen_emotion,qwen_music_focus,qwen_links_music_to_story
+hr4mgit,Actors' real singing voices and singing as plot,moved,main,True,moved,main,True
+k7imvyv,Actors' real singing voices and singing as plot,admiring,main,False,admiring,main,False
+d4nynma,Asking what song is playing,curious,main,False,curious,main,False
+gqci535,Asking what song is playing,curious,main,True,curious,main,True
+kgldwnn,Asking what song is playing,curious,main,True,curious,main,True
+kbb8dpp,Asking what song is playing,curious,main,True,curious,main,True
+l2f0dvz,Asking what song is playing,curious,main,True,curious,main,True
+okswcb7,Asking what song is playing,neutral,main,False,curious,main,False
+gaso3at,Asking what song is playing,curious,main,True,curious,main,True
+gx36ekc,"Classical music, instruments, and realistic musicianship",admiring,main,False,admiring,main,True
+jb82yyy,"Classical music, instruments, and realistic musicianship",curious,main,True,curious,main,False
+i3rser9,"Classical music, instruments, and realistic musicianship",admiring,main,True,admiring,main,True
+kdol8eh,"Classical music, instruments, and realistic musicianship",neutral,passing,False,neutral,none,False
+hkd17wj,Fictional bands: wanting real songs and concerts,excited,main,False,excited,main,False
+k94qlxk,"Loving a specific song: catchy, stuck in my head",excited,main,False,excited,main,False
+l2uemc2,"Loving a specific song: catchy, stuck in my head",excited,main,True,excited,main,True
+fqx33os,"Loving a specific song: catchy, stuck in my head",admiring,main,True,moved,main,True
+k6673o5,"Loving a specific song: catchy, stuck in my head",neutral,main,False,critical,none,False
+ct5t50v,"Loving a specific song: catchy, stuck in my head",excited,main,False,admiring,main,False
+oxfvwpm,Music praised as one part of a drama's overall appeal,admiring,passing,False,admiring,passing,False
+p5gknzn,Music praised as one part of a drama's overall appeal,excited,passing,False,admiring,passing,False
+fmrk7l0,Music praised as one part of a drama's overall appeal,excited,passing,False,admiring,passing,False
+mows9my,Music praised as one part of a drama's overall appeal,admiring,main,False,admiring,main,False
+j9qreth,Music praised as one part of a drama's overall appeal,critical,passing,True,admiring,passing,False
+ehr0syq,Music praised as one part of a drama's overall appeal,admiring,passing,False,admiring,passing,False
+hkb45jl,Music praised as one part of a drama's overall appeal,critical,main,False,moved,passing,False
+ojhyvyi,Music praised as one part of a drama's overall appeal,excited,main,False,excited,passing,False
+h276uuv,OST praise and where to listen,moved,main,False,moved,main,False
+fqnx0pi,OST praise and where to listen,admiring,main,True,admiring,main,False
+kz6o6xx,OST praise and where to listen,neutral,main,False,admiring,main,False
+g3dp6w9,OST praise and where to listen,excited,main,False,excited,main,False
+ftj15g0,OST praise and where to listen,excited,main,True,moved,main,False
+h29yowo,OST praise and where to listen,excited,main,False,excited,main,False
+maduwlo,OST praise and where to listen,neutral,main,True,admiring,main,True
+mowxtfx,OST praise and where to listen,excited,main,False,admiring,main,False
+ite9s0l,OST praise and where to listen,neutral,main,False,neutral,main,False
+fnroqak,OST praise and where to listen,excited,main,False,excited,main,False
+h36vxt3,OST praise and where to listen,moved,main,False,admiring,passing,False
+hp8ouhn,OST praise and where to listen,excited,main,True,excited,main,False
+h582wdo,OST praise and where to listen,excited,main,True,admiring,main,False
+f0uutq0,OST praise and where to listen,admiring,main,True,admiring,main,False
+k9wiflb,OST praise and where to listen,excited,main,True,excited,main,False
+jddkxly,OST praise and where to listen,excited,main,False,admiring,main,False
+kgyfvbr,OST praise and where to listen,amused,main,False,excited,main,False
+h1h7xmu,OST praise and where to listen,excited,main,False,excited,main,False
+pd0zc51,OST praise and where to listen,excited,main,False,admiring,main,False
+k5v1ike,OST praise and where to listen,excited,main,False,excited,main,False
+h0mv8xl,OST praise and where to listen,admiring,main,False,admiring,main,False
+d5tv67d,OST praise and where to listen,admiring,main,True,admiring,main,False

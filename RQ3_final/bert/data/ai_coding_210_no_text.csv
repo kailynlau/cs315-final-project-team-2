@@ -1,0 +1,211 @@
+sample_id,theme,emotion,valence,music_focus,links_music_to_story
+1,Actors' real singing voices and singing as plot,amused,positive,passing,no
+2,Actors' real singing voices and singing as plot,neutral,neutral,none,no
+3,Actors' real singing voices and singing as plot,neutral,neutral,none,no
+4,Actors' real singing voices and singing as plot,amused,positive,passing,yes
+5,Actors' real singing voices and singing as plot,critical,negative,passing,no
+6,Actors' real singing voices and singing as plot,critical,negative,main,yes
+7,Actors' real singing voices and singing as plot,curious,neutral,main,no
+8,Actors' real singing voices and singing as plot,neutral,neutral,passing,no
+9,Actors' real singing voices and singing as plot,neutral,neutral,main,no
+10,Actors' real singing voices and singing as plot,neutral,neutral,passing,yes
+11,Actors' real singing voices and singing as plot,neutral,neutral,main,no
+12,Actors' real singing voices and singing as plot,moved,positive,main,yes
+13,Actors' real singing voices and singing as plot,critical,negative,passing,no
+14,Actors' real singing voices and singing as plot,neutral,neutral,passing,no
+15,Actors' real singing voices and singing as plot,curious,neutral,passing,no
+16,Actors' real singing voices and singing as plot,neutral,neutral,main,no
+17,Actors' real singing voices and singing as plot,excited,positive,main,no
+18,Actors' real singing voices and singing as plot,curious,neutral,main,no
+19,Actors' real singing voices and singing as plot,curious,neutral,passing,yes
+20,Actors' real singing voices and singing as plot,admiring,positive,main,no
+21,Actors' real singing voices and singing as plot,amused,positive,main,yes
+22,Actors' real singing voices and singing as plot,admiring,positive,main,no
+23,Actors' real singing voices and singing as plot,critical,negative,passing,no
+24,Actors' real singing voices and singing as plot,critical,negative,passing,yes
+25,Actors' real singing voices and singing as plot,neutral,neutral,passing,no
+26,Actors' real singing voices and singing as plot,neutral,neutral,passing,no
+27,Actors' real singing voices and singing as plot,admiring,positive,main,no
+28,Actors' real singing voices and singing as plot,neutral,neutral,main,no
+29,Actors' real singing voices and singing as plot,admiring,positive,main,no
+30,Actors' real singing voices and singing as plot,neutral,neutral,none,no
+31,Asking what song is playing,curious,neutral,main,yes
+32,Asking what song is playing,curious,neutral,main,no
+33,Asking what song is playing,curious,neutral,main,yes
+34,Asking what song is playing,curious,neutral,main,no
+35,Asking what song is playing,curious,neutral,main,no
+36,Asking what song is playing,curious,neutral,main,yes
+37,Asking what song is playing,curious,neutral,main,no
+38,Asking what song is playing,curious,neutral,main,no
+39,Asking what song is playing,curious,neutral,main,no
+40,Asking what song is playing,curious,neutral,main,yes
+41,Asking what song is playing,curious,neutral,main,yes
+42,Asking what song is playing,curious,neutral,main,yes
+43,Asking what song is playing,curious,neutral,main,yes
+44,Asking what song is playing,curious,neutral,main,yes
+45,Asking what song is playing,curious,neutral,main,yes
+46,Asking what song is playing,curious,neutral,main,yes
+47,Asking what song is playing,curious,neutral,main,no
+48,Asking what song is playing,curious,neutral,main,no
+49,Asking what song is playing,curious,neutral,main,no
+50,Asking what song is playing,curious,neutral,main,yes
+51,Asking what song is playing,curious,neutral,main,no
+52,Asking what song is playing,neutral,neutral,main,no
+53,Asking what song is playing,excited,positive,main,no
+54,Asking what song is playing,curious,neutral,main,no
+55,Asking what song is playing,curious,neutral,main,no
+56,Asking what song is playing,curious,neutral,main,no
+57,Asking what song is playing,curious,neutral,main,no
+58,Asking what song is playing,curious,neutral,main,yes
+59,Asking what song is playing,curious,neutral,main,no
+60,Asking what song is playing,critical,negative,main,yes
+61,"Classical music, instruments, and realistic musicianship",neutral,neutral,main,no
+62,"Classical music, instruments, and realistic musicianship",admiring,positive,main,no
+63,"Classical music, instruments, and realistic musicianship",admiring,positive,main,yes
+64,"Classical music, instruments, and realistic musicianship",curious,neutral,passing,no
+65,"Classical music, instruments, and realistic musicianship",admiring,positive,main,no
+66,"Classical music, instruments, and realistic musicianship",admiring,positive,passing,no
+67,"Classical music, instruments, and realistic musicianship",critical,negative,main,no
+68,"Classical music, instruments, and realistic musicianship",critical,negative,passing,no
+69,"Classical music, instruments, and realistic musicianship",curious,neutral,main,no
+70,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+71,"Classical music, instruments, and realistic musicianship",curious,neutral,main,no
+72,"Classical music, instruments, and realistic musicianship",admiring,positive,passing,no
+73,"Classical music, instruments, and realistic musicianship",admiring,positive,main,yes
+74,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+75,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+76,"Classical music, instruments, and realistic musicianship",neutral,neutral,main,no
+77,"Classical music, instruments, and realistic musicianship",critical,negative,passing,no
+78,"Classical music, instruments, and realistic musicianship",amused,positive,passing,no
+79,"Classical music, instruments, and realistic musicianship",curious,neutral,main,yes
+80,"Classical music, instruments, and realistic musicianship",admiring,positive,main,no
+81,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+82,"Classical music, instruments, and realistic musicianship",moved,positive,main,yes
+83,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+84,"Classical music, instruments, and realistic musicianship",critical,negative,main,no
+85,"Classical music, instruments, and realistic musicianship",curious,neutral,main,yes
+86,"Classical music, instruments, and realistic musicianship",neutral,neutral,main,no
+87,"Classical music, instruments, and realistic musicianship",admiring,positive,main,yes
+88,"Classical music, instruments, and realistic musicianship",curious,neutral,passing,no
+89,"Classical music, instruments, and realistic musicianship",neutral,neutral,passing,no
+90,"Classical music, instruments, and realistic musicianship",curious,neutral,main,yes
+91,Fictional bands: wanting real songs and concerts,critical,negative,passing,no
+92,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+93,Fictional bands: wanting real songs and concerts,neutral,neutral,passing,no
+94,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+95,Fictional bands: wanting real songs and concerts,admiring,positive,main,no
+96,Fictional bands: wanting real songs and concerts,critical,negative,passing,no
+97,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+98,Fictional bands: wanting real songs and concerts,neutral,neutral,passing,no
+99,Fictional bands: wanting real songs and concerts,excited,positive,none,no
+100,Fictional bands: wanting real songs and concerts,excited,positive,passing,no
+101,Fictional bands: wanting real songs and concerts,neutral,neutral,passing,no
+102,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+103,Fictional bands: wanting real songs and concerts,neutral,neutral,passing,yes
+104,Fictional bands: wanting real songs and concerts,critical,negative,passing,no
+105,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+106,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+107,Fictional bands: wanting real songs and concerts,amused,positive,none,no
+108,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+109,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+110,Fictional bands: wanting real songs and concerts,neutral,neutral,main,yes
+111,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+112,Fictional bands: wanting real songs and concerts,neutral,neutral,none,no
+113,Fictional bands: wanting real songs and concerts,amused,positive,passing,no
+114,Fictional bands: wanting real songs and concerts,amused,positive,passing,no
+115,Fictional bands: wanting real songs and concerts,excited,positive,main,no
+116,Fictional bands: wanting real songs and concerts,amused,positive,main,yes
+117,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+118,Fictional bands: wanting real songs and concerts,curious,neutral,passing,no
+119,Fictional bands: wanting real songs and concerts,critical,negative,main,yes
+120,Fictional bands: wanting real songs and concerts,neutral,neutral,passing,no
+121,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+122,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+123,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+124,"Loving a specific song: catchy, stuck in my head",moved,positive,main,yes
+125,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+126,"Loving a specific song: catchy, stuck in my head",admiring,positive,main,no
+127,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+128,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+129,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+130,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+131,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+132,"Loving a specific song: catchy, stuck in my head",critical,negative,passing,yes
+133,"Loving a specific song: catchy, stuck in my head",amused,positive,none,no
+134,"Loving a specific song: catchy, stuck in my head",amused,positive,passing,no
+135,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+136,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+137,"Loving a specific song: catchy, stuck in my head",critical,negative,main,no
+138,"Loving a specific song: catchy, stuck in my head",critical,negative,main,no
+139,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+140,"Loving a specific song: catchy, stuck in my head",excited,positive,main,yes
+141,"Loving a specific song: catchy, stuck in my head",admiring,positive,main,yes
+142,"Loving a specific song: catchy, stuck in my head",neutral,neutral,main,no
+143,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+144,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+145,"Loving a specific song: catchy, stuck in my head",amused,positive,main,yes
+146,"Loving a specific song: catchy, stuck in my head",amused,positive,main,no
+147,"Loving a specific song: catchy, stuck in my head",admiring,positive,main,no
+148,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+149,"Loving a specific song: catchy, stuck in my head",excited,positive,main,no
+150,"Loving a specific song: catchy, stuck in my head",admiring,positive,main,yes
+151,Music praised as one part of a drama's overall appeal,admiring,positive,none,no
+152,Music praised as one part of a drama's overall appeal,critical,negative,none,no
+153,Music praised as one part of a drama's overall appeal,admiring,positive,passing,no
+154,Music praised as one part of a drama's overall appeal,curious,neutral,main,no
+155,Music praised as one part of a drama's overall appeal,moved,positive,passing,no
+156,Music praised as one part of a drama's overall appeal,excited,positive,main,yes
+157,Music praised as one part of a drama's overall appeal,excited,positive,passing,no
+158,Music praised as one part of a drama's overall appeal,excited,positive,passing,no
+159,Music praised as one part of a drama's overall appeal,admiring,positive,passing,no
+160,Music praised as one part of a drama's overall appeal,excited,positive,passing,no
+161,Music praised as one part of a drama's overall appeal,admiring,positive,main,no
+162,Music praised as one part of a drama's overall appeal,excited,positive,passing,no
+163,Music praised as one part of a drama's overall appeal,critical,negative,none,no
+164,Music praised as one part of a drama's overall appeal,curious,neutral,main,no
+165,Music praised as one part of a drama's overall appeal,neutral,neutral,passing,no
+166,Music praised as one part of a drama's overall appeal,admiring,positive,main,no
+167,Music praised as one part of a drama's overall appeal,critical,negative,main,yes
+168,Music praised as one part of a drama's overall appeal,admiring,positive,main,yes
+169,Music praised as one part of a drama's overall appeal,critical,negative,passing,yes
+170,Music praised as one part of a drama's overall appeal,excited,positive,main,no
+171,Music praised as one part of a drama's overall appeal,admiring,positive,passing,no
+172,Music praised as one part of a drama's overall appeal,admiring,positive,passing,no
+173,Music praised as one part of a drama's overall appeal,moved,positive,main,yes
+174,Music praised as one part of a drama's overall appeal,critical,negative,main,no
+175,Music praised as one part of a drama's overall appeal,admiring,positive,main,no
+176,Music praised as one part of a drama's overall appeal,excited,positive,main,no
+177,Music praised as one part of a drama's overall appeal,admiring,positive,main,no
+178,Music praised as one part of a drama's overall appeal,excited,positive,none,no
+179,Music praised as one part of a drama's overall appeal,neutral,neutral,main,no
+180,Music praised as one part of a drama's overall appeal,critical,negative,main,yes
+181,OST praise and where to listen,moved,positive,main,no
+182,OST praise and where to listen,amused,positive,main,no
+183,OST praise and where to listen,admiring,positive,main,yes
+184,OST praise and where to listen,admiring,positive,main,no
+185,OST praise and where to listen,neutral,neutral,main,no
+186,OST praise and where to listen,critical,negative,passing,no
+187,OST praise and where to listen,excited,positive,main,no
+188,OST praise and where to listen,moved,positive,main,yes
+189,OST praise and where to listen,excited,positive,main,yes
+190,OST praise and where to listen,excited,positive,main,no
+191,OST praise and where to listen,amused,positive,main,no
+192,OST praise and where to listen,neutral,neutral,main,yes
+193,OST praise and where to listen,neutral,neutral,passing,no
+194,OST praise and where to listen,excited,positive,main,no
+195,OST praise and where to listen,neutral,neutral,main,no
+196,OST praise and where to listen,excited,positive,main,no
+197,OST praise and where to listen,moved,positive,main,no
+198,OST praise and where to listen,excited,positive,main,yes
+199,OST praise and where to listen,excited,positive,main,yes
+200,OST praise and where to listen,excited,positive,main,yes
+201,OST praise and where to listen,admiring,positive,main,yes
+202,OST praise and where to listen,excited,positive,main,yes
+203,OST praise and where to listen,excited,positive,main,no
+204,OST praise and where to listen,moved,positive,main,no
+205,OST praise and where to listen,amused,positive,main,no
+206,OST praise and where to listen,excited,positive,main,no
+207,OST praise and where to listen,excited,positive,main,no
+208,OST praise and where to listen,excited,positive,main,no
+209,OST praise and where to listen,admiring,positive,main,no
+210,OST praise and where to listen,admiring,positive,main,yes

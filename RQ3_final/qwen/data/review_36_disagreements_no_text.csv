@@ -1,0 +1,37 @@
+id,doc_id,bertopic_label,qwen_label,reviewer_1,reviewer_2,first_pass_agree,final_decision
+1,dn2k0z5,Music praised as one part of a drama's overall appeal,love_specific_song,Qwen,BERTopic,False,Qwen
+2,g4bs2h6,"Loving a specific song: catchy, stuck in my head",ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+3,l10p1o2,Actors' real singing voices and singing as plot,ost_praise_where_to_listen,Qwen,Qwen,True,Qwen
+4,g4ayir0,"Classical music, instruments, and realistic musicianship",music_in_overall_appeal + ost_praise_where_to_listen,Neither,Neither,True,Neither
+5,gz0u8ja,Fictional bands: wanting real songs and concerts,real_singing_or_singing_as_plot,Qwen,Qwen,True,Qwen
+6,g5cse9n,Asking what song is playing,not_about_music,BERTopic,Qwen,False,Qwen
+7,g5ozwfw,Actors' real singing voices and singing as plot,ost_praise_where_to_listen,Qwen,Qwen,True,Qwen
+8,htuzw6s,Fictional bands: wanting real songs and concerts,real_singing_or_singing_as_plot,BERTopic,Qwen,False,BERTopic
+9,l2uemc2,"Loving a specific song: catchy, stuck in my head",real_singing_or_singing_as_plot + ost_praise_where_to_listen,Qwen,Qwen,True,Qwen
+10,khe80jr,Asking what song is playing,ost_praise_where_to_listen,Qwen,Qwen,True,Qwen
+11,k5xrvu6,OST praise and where to listen,real_singing_or_singing_as_plot,Qwen,Qwen,True,Qwen
+12,odqi0y1,Actors' real singing voices and singing as plot,ost_praise_where_to_listen + fictional_band_wants_real_music,Qwen,BERTopic,False,BERTopic
+13,k59n79i,Asking what song is playing,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+14,d735w94,Music praised as one part of a drama's overall appeal,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+15,g7xbnqj,OST praise and where to listen,not_about_music,Qwen,Qwen,True,Qwen
+16,kbll046,Actors' real singing voices and singing as plot,music_in_overall_appeal,BERTopic,BERTopic,True,BERTopic
+17,kb8tw0z,Asking what song is playing,ost_praise_where_to_listen,Qwen,Qwen,True,Qwen
+18,k958ehj,Asking what song is playing,ost_praise_where_to_listen + real_singing_or_singing_as_plot,Qwen,Qwen,True,Qwen
+19,kgvfend,Music praised as one part of a drama's overall appeal,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+20,k8kj5rk,Music praised as one part of a drama's overall appeal,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+21,d5twx5c,Music praised as one part of a drama's overall appeal,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+22,kc66kgp,"Loving a specific song: catchy, stuck in my head",real_singing_or_singing_as_plot,Qwen,Qwen,True,Qwen
+23,jwd0ra3,"Classical music, instruments, and realistic musicianship",music_in_overall_appeal + real_singing_or_singing_as_plot,Qwen,Qwen,True,Qwen
+24,ltvdcvh,"Classical music, instruments, and realistic musicianship",real_singing_or_singing_as_plot,BERTopic,BERTopic,True,BERTopic
+25,khe7no2,Asking what song is playing,fictional_band_wants_real_music,BERTopic,BERTopic,True,BERTopic
+26,htxng6k,Music praised as one part of a drama's overall appeal,ost_praise_where_to_listen,BERTopic,Qwen,False,BERTopic
+27,gwtbq7s,Music praised as one part of a drama's overall appeal,classical_instruments_musicianship,Qwen,Qwen,True,Qwen
+28,l2ybbr6,OST praise and where to listen,fictional_band_wants_real_music,BERTopic,BERTopic,True,BERTopic
+29,d5tgjg3,Music praised as one part of a drama's overall appeal,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+30,k2bexau,Asking what song is playing,real_singing_or_singing_as_plot,BERTopic,BERTopic,True,BERTopic
+31,g5f4i9w,Actors' real singing voices and singing as plot,asking_what_song,Qwen,Qwen,True,Qwen
+32,h66kixd,Asking what song is playing,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+33,fyd8a12,Asking what song is playing,ost_praise_where_to_listen + real_singing_or_singing_as_plot,Qwen,BERTopic,False,Qwen
+34,gx36ekc,"Classical music, instruments, and realistic musicianship",real_singing_or_singing_as_plot,Qwen,Qwen,True,Qwen
+35,jvmw21b,Asking what song is playing,ost_praise_where_to_listen,BERTopic,BERTopic,True,BERTopic
+36,crdi2pq,OST praise and where to listen,asking_what_song,BERTopic,BERTopic,True,BERTopic
